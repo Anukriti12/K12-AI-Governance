@@ -1,0 +1,383 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-04-03">
+    <creator>NetworkX 3.1</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="state" type="string" />
+      <attribute id="1" title="region" type="string" />
+      <attribute id="2" title="url" type="string" />
+      <attribute id="3" title="publication_date" type="string" />
+      <attribute id="4" title="version" type="string" />
+      <attribute id="5" title="has_guidance" type="string" />
+      <attribute id="6" title="notes" type="string" />
+    </attributes>
+    <nodes>
+      <node id="AK" label="AK">
+        <attvalues>
+          <attvalue for="0" value="Alaska" />
+          <attvalue for="1" value="West" />
+          <attvalue for="2" value="https://education.alaska.gov/" />
+          <attvalue for="3" value="2024-09-01 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="CA" label="CA">
+        <attvalues>
+          <attvalue for="0" value="California" />
+          <attvalue for="1" value="West" />
+          <attvalue for="2" value="https://www.cde.ca.gov/" />
+          <attvalue for="3" value="2024-08-01 00:00:00" />
+          <attvalue for="4" value="2.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="Updated 2024" />
+        </attvalues>
+      </node>
+      <node id="CO" label="CO">
+        <attvalues>
+          <attvalue for="0" value="Colorado" />
+          <attvalue for="1" value="West" />
+          <attvalue for="2" value="https://www.cde.state.co.us/" />
+          <attvalue for="3" value="2024-05-01 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="CT" label="CT">
+        <attvalues>
+          <attvalue for="0" value="Connecticut" />
+          <attvalue for="1" value="Northeast" />
+          <attvalue for="2" value="https://portal.ct.gov/SDE" />
+          <attvalue for="3" value="2024-10-01 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="Delaware" label="Delaware">
+        <attvalues>
+          <attvalue for="0" value="Delaware" />
+          <attvalue for="1" value="West" />
+          <attvalue for="2" value="https://www.azed.gov/" />
+          <attvalue for="3" value="2024-06-15 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="GA" label="GA">
+        <attvalues>
+          <attvalue for="0" value="Georgia" />
+          <attvalue for="1" value="South" />
+          <attvalue for="2" value="https://www.gadoe.org/" />
+          <attvalue for="3" value="2025-01-01 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="Hawaii" label="Hawaii">
+        <attvalues>
+          <attvalue for="0" value="Hawaii" />
+          <attvalue for="1" value="South" />
+          <attvalue for="2" value="https://dese.ade.arkansas.gov/" />
+          <attvalue for="3" value="2024-11-01 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="IN" label="IN">
+        <attvalues>
+          <attvalue for="0" value="Indiana" />
+          <attvalue for="1" value="Midwest" />
+          <attvalue for="2" value="https://www.in.gov/doe/" />
+          <attvalue for="3" value="2024-08-15 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="KY" label="KY">
+        <attvalues>
+          <attvalue for="0" value="Kentucky" />
+          <attvalue for="1" value="South" />
+          <attvalue for="2" value="https://education.ky.gov/" />
+          <attvalue for="3" value="2024-09-01 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="LA" label="LA">
+        <attvalues>
+          <attvalue for="0" value="Louisiana" />
+          <attvalue for="1" value="South" />
+          <attvalue for="2" value="https://www.louisianabelieves.com/" />
+          <attvalue for="3" value="2024-07-15 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="MA" label="MA">
+        <attvalues>
+          <attvalue for="0" value="Massachusetts" />
+          <attvalue for="1" value="Northeast" />
+          <attvalue for="2" value="https://www.doe.mass.edu/" />
+          <attvalue for="3" value="2024-04-01 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="Early adopter" />
+        </attvalues>
+      </node>
+      <node id="ME" label="ME">
+        <attvalues>
+          <attvalue for="0" value="Maine" />
+          <attvalue for="1" value="Northeast" />
+          <attvalue for="2" value="https://www.maine.gov/doe/" />
+          <attvalue for="3" value="2025-01-15 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="MI" label="MI">
+        <attvalues>
+          <attvalue for="0" value="Michigan" />
+          <attvalue for="1" value="Midwest" />
+          <attvalue for="2" value="https://www.michigan.gov/mde/" />
+          <attvalue for="3" value="2024-10-15 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="MN" label="MN">
+        <attvalues>
+          <attvalue for="0" value="Minnesota" />
+          <attvalue for="1" value="Midwest" />
+          <attvalue for="2" value="https://education.mn.gov/" />
+          <attvalue for="3" value="2024-11-01 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="MO" label="MO">
+        <attvalues>
+          <attvalue for="0" value="Missouri" />
+          <attvalue for="1" value="Midwest" />
+          <attvalue for="2" value="https://dese.mo.gov/" />
+          <attvalue for="3" value="2024-08-01 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="MS" label="MS">
+        <attvalues>
+          <attvalue for="0" value="Mississippi" />
+          <attvalue for="1" value="South" />
+          <attvalue for="2" value="https://www.mdek12.org/" />
+          <attvalue for="3" value="2025-02-01 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="MT" label="MT">
+        <attvalues>
+          <attvalue for="0" value="Montana" />
+          <attvalue for="1" value="West" />
+          <attvalue for="2" value="https://opi.mt.gov/" />
+          <attvalue for="3" value="2024-09-01 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="NC" label="NC">
+        <attvalues>
+          <attvalue for="0" value="North Carolina" />
+          <attvalue for="1" value="South" />
+          <attvalue for="2" value="https://www.dpi.nc.gov/" />
+          <attvalue for="3" value="2024-04-15 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="Early adopter" />
+        </attvalues>
+      </node>
+      <node id="NewMexico" label="NewMexico">
+        <attvalues>
+          <attvalue for="0" value="NewMexico" />
+          <attvalue for="1" value="West" />
+          <attvalue for="2" value="https://www.sde.idaho.gov/" />
+          <attvalue for="3" value="2024-09-15 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="NJ" label="NJ">
+        <attvalues>
+          <attvalue for="0" value="New Jersey" />
+          <attvalue for="1" value="Northeast" />
+          <attvalue for="2" value="https://www.nj.gov/education/" />
+          <attvalue for="3" value="2024-07-01 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="NorthDakota" label="NorthDakota">
+        <attvalues>
+          <attvalue for="0" value="NorthDakota" />
+          <attvalue for="1" value="Midwest" />
+          <attvalue for="2" value="https://www.isbe.net/" />
+          <attvalue for="3" value="2024-12-01 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="NV" label="NV">
+        <attvalues>
+          <attvalue for="0" value="Nevada" />
+          <attvalue for="1" value="West" />
+          <attvalue for="2" value="https://doe.nv.gov/" />
+          <attvalue for="3" value="2024-12-15 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="OH" label="OH">
+        <attvalues>
+          <attvalue for="0" value="Ohio" />
+          <attvalue for="1" value="Midwest" />
+          <attvalue for="2" value="https://education.ohio.gov/" />
+          <attvalue for="3" value="2024-09-15 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="Oklahoma" label="Oklahoma">
+        <attvalues>
+          <attvalue for="0" value="Oklahoma" />
+          <attvalue for="1" value="Midwest" />
+          <attvalue for="2" value="https://educateiowa.gov/" />
+          <attvalue for="3" value="2024-11-15 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="OR" label="OR">
+        <attvalues>
+          <attvalue for="0" value="Oregon" />
+          <attvalue for="1" value="West" />
+          <attvalue for="2" value="https://www.oregon.gov/ode/" />
+          <attvalue for="3" value="2024-11-15 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="PuertoRico" label="PuertoRico">
+        <attvalues>
+          <attvalue for="0" value="PuertoRico" />
+          <attvalue for="1" value="Midwest" />
+          <attvalue for="2" value="https://www.ksde.org/" />
+          <attvalue for="3" value="2024-10-01 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="RhodeIsland" label="RhodeIsland">
+        <attvalues>
+          <attvalue for="0" value="RhodeIsland" />
+          <attvalue for="1" value="Northeast" />
+          <attvalue for="2" value="https://marylandpublicschools.org/" />
+          <attvalue for="3" value="2024-06-01 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="Utah" label="Utah">
+        <attvalues>
+          <attvalue for="0" value="Utah" />
+          <attvalue for="1" value="Northeast" />
+          <attvalue for="2" value="https://www.education.nh.gov/" />
+          <attvalue for="3" value="2024-10-01 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="VA" label="VA">
+        <attvalues>
+          <attvalue for="0" value="Virginia" />
+          <attvalue for="1" value="South" />
+          <attvalue for="2" value="https://www.doe.virginia.gov/" />
+          <attvalue for="3" value="2024-06-15 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="Washington" label="Washington">
+        <attvalues>
+          <attvalue for="0" value="Washington" />
+          <attvalue for="1" value="Northeast" />
+          <attvalue for="2" value="https://www.nysed.gov/" />
+          <attvalue for="3" value="2024-05-15 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="WestVirginia" label="WestVirginia">
+        <attvalues>
+          <attvalue for="0" value="WestVirginia" />
+          <attvalue for="1" value="Northeast" />
+          <attvalue for="2" value="https://www.nysed.gov/" />
+          <attvalue for="3" value="2024-05-15 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="Wisconsin" label="Wisconsin">
+        <attvalues>
+          <attvalue for="0" value="Wisconsin" />
+          <attvalue for="1" value="Northeast" />
+          <attvalue for="2" value="https://www.nysed.gov/" />
+          <attvalue for="3" value="2024-05-15 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+      <node id="Wyoming" label="Wyoming">
+        <attvalues>
+          <attvalue for="0" value="Wyoming" />
+          <attvalue for="1" value="South" />
+          <attvalue for="2" value="https://tea.texas.gov/" />
+          <attvalue for="3" value="2024-08-15 00:00:00" />
+          <attvalue for="4" value="1.0" />
+          <attvalue for="5" value="True" />
+          <attvalue for="6" value="nan" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges />
+  </graph>
+</gexf>

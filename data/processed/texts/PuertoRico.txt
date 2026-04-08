@@ -1,0 +1,1234 @@
+Artificial intelligence in the 
+educational system
+Yo
+Undersecretary for Academic and Programmatic Affairs
+2024-25
+
+All rights reserved
+Cover art
+© August 2024 by the Department of Education of Puerto Rico
+Reinaldo Santiago Serpa
+Department of Education of Puerto Rico 
+Ave. Tnte. César González, esq. Calle Juan 
+Calaf, Urb. Industrial Tres 
+Monjitas Hato Rey, PR 00917
+Cover image
+Telephone: 787 759 2000
+Posted by
+Graphic arts and scenography technician
+https://www.shutterstock.com/es/
+ii
+
+2024
+iii
+Artificial 
+intelligence in 
+the educational system
+
+EXPLANATORY NOTE
+This normative document will be in effect until the next curriculum review is carried out in 
+accordance with the current School Curriculum Regulations of the Department of Education of 
+Puerto Rico or its revision. This document repeals previous provisions or other established 
+norms that contravene the content through public policy (circular letters, manuals, guides or 
+memoranda) that are in conflict, in whole or in part.
+The Department of Education does not discriminate on the basis of age, race, color, sex, birth, 
+veteran status, political or religious ideology, social origin or condition, sexual orientation or 
+gender identity, disability or physical or mental handicap; or for being a victim of domestic 
+violence, sexual assault or stalking.
+PUBLIC POLICY NOTICE
+VALIDITY
+For legal purposes, in relation to the Civil Rights Act of 1984, the use of the terms school 
+principal, teacher, students and any other terms that may refer to both genders, includes both 
+male and female.
+iv
+
+LEGAL BASIS ................................................ .................................................. ............................ 2
+ARTIFICIAL INTELLIGENCE....................................................................................................... 7
+CHALLENGES AND RISKS OF AI IN THE EDUCATION SYSTEM................................................................ 15
+INTRODUCTION........................................................................................................................ 1
+AI INTEGRATION OBJECTIVES WITH A HUMAN-CENTERED APPROACH
+.................................................. .................................................. ............................................ 6
+ADVANCES AND BENEFITS OF AI IN EDUCATION.......................................................................... 13
+EDITOR BOARD ................................................ .................................................. ......................ix
+MESSAGE FROM THE UNDERSECRETARY................................................................................................viii
+.................................................. .................................................. ............................................ 5
+3. Home and community applications.................................................................................. 11
+Challenges........................................................................................................................................ 15
+MESSAGE FROM THE SECRETARY ................................................................................................vii
+PURPOSE OF AI INTEGRATION WITH HUMAN-CENTERED APPROACH
+2. Applications in administrative offices................................................................................. 10
+b. To integrate AI technologies into teaching administrative work........................ 19
+c. To integrate AI technologies into the integrated support process ........................................ 19
+AI INTEGRATION APPROACH....................................................................................................... 5
+AI APPLICATIONS IN THE EDUCATION SYSTEM....................................................................................... 9
+1. Classroom Applications ................................................................................................. 9
+a. To integrate AI technologies into the curriculum and personalize learning........... 18
+PROGRAMMATIC GOALS....................................................................................................................... 4
+VISION AND MISSION ....................................................................................................................... 4
+What are the types of AI? ................................................................................................................. 7
+POSSIBLE USES OF AI IN THE EDUCATION SYSTEM ....................................................................... 18
+FUNDAMENTALS OF DEPR................................................. .................................................. ....... 4
+What is AI?................................................................................................................................. 7
+Risks........................................................................................................................................ 16
+v
+TABLE OF CONTENTS
+
+CONCLUSION................................................................................................................................. 31
+24
+THE IMPORTANCE OF PROFESSIONAL DEVELOPMENT IN THE USE OF AI.......................................... 28
+THE DEVELOPMENT OF SOFT SKILLS TO INTEGRATE AI
+REFERENCES................................................................................................................................. 33
+GENERATIVE AI AND POWERFUL QUESTION ASKING ....................................................... 26
+ETHICAL PRINCIPLES FOR THE USE OF ARTIFICIAL INTELLIGENCE .......................................................... 22
+..................................................
+I saw
+
+MESSAGE FROM THE SECRETARY
+vii
+
+MESSAGE FROM THE UNDERSECRETARY
+viii
+
+Dr. Beverly Morro Vega 
+Undersecretary for Academic and 
+Programmatic Affairs
+Prof. Tania Morales Morales Special 
+Assistant to the Undersecretary 
+for Academic and Programmatic 
+Affairs
+Mr. Daniel R. Vélez Cabrera Associate 
+Undersecretary
+Dr. Yanira I. Raíces Vega 
+Secretary
+Prof. Janicet Torres Fernández Editor 
+of the Undersecretariat for Academic and 
+Programmatic Affairs
+ix
+EDITORIAL BOARD
+
+These qualities of AI technologies will allow us to expand our toolbox and adapt our teaching or work methodologies 
+to prepare new generations for the challenges of the 21st century, while emphasizing their emotional and 
+psychological development. This human component is crucial and makes a significant difference in ensuring that 
+children and young people in Puerto Rico have "access to a liberating, comprehensive, and relevant education 
+that will help them develop fully in their lives" (Law 85-2018, as amended).
+From this perspective, the integration of AI technologies in the teaching and learning process – or at work – will 
+allow the public education system to benefit from more flexible models that respond quickly to changes and needs 
+in the environment in a timely and relevant manner. It will also be a transformative opportunity to foster closer 
+collaboration between all actors in the educational scenario (students, families, teachers and administrators) and 
+achieve more efficient and effective performance, according to each role.
+The integration of AI technologies into our educational model will focus on leveraging its capabilities to personalize 
+learning and address individual academic needs to improve student academic achievement.
+The Artificial Intelligence (AI) revolution is rapidly changing various sectors of society, and education is no 
+exception. It has quickly become an inevitable element of the dynamic teaching landscape at the primary, 
+secondary and post-secondary levels. These new circumstances invite us to think carefully about the potential and 
+scope of integrating AI into our educational system, as well as the possible challenges to achieve it and the 
+expected results.
+It will therefore be essential to be open to the changes that AI technologies impose on the teaching and learning 
+process or on working with critical thinking. This will be done in order to analyze each proposal, resource or strategy 
+to ensure that AI technologies and the DEPR staff work in synergy to improve the educational process.
+However, it is essential to balance this flexibility with quality and ethics in teaching or work. That is why this 
+document is a prescriptive one that aims to provide timely knowledge about AI technologies in learning and provide 
+a frame of reference to determine how the various technological proposals with AI can be adapted and benefit our 
+school or work communities. As all of us (teachers and non-teachers) in the Department of Education of Puerto 
+Rico (DEPR) embrace the potential of AI technologies to revolutionize teaching and learning or work, we will have 
+to face the harsh reality of inequality in access and the need for ethical considerations around its application.
+1
+INTRODUCTION
+
+• e. The educational management of the school must comply with the purposes that the 
+Constitution and this Law establish for the Public Education System of Puerto Rico […].
+The Elementary and Secondary Education Act of 1965 (ESEA), as amended by the Every 
+Student Succeeds Act (ESSA), seeks to ensure that all students have a fair, equal, and 
+significant opportunity to obtain a high-quality education and achieve, at a minimum, proficiency 
+in the core subjects, according to the content standards established by the state. In addition, it 
+enables the development of the Schoolwide project in schools. All processes carried out in 
+schools, including school organization, will comply with the requirements established in this law.
+• d.10. The student to whom the Department aspires is one with an integrated, holistic 
+personality, sensitive as a citizen, committed to the common good, and with the skills 
+and attitudes that allow him to contribute to Puerto Rico and his community in a 
+proactive manner.
+• d.3. The overall goal of education is to develop students to the fullest extent of their 
+abilities and to ensure that they graduate prepared in STEM or STEAM subjects, so 
+that they can compete in the global economy. At the same time, they should be allowed 
+to develop their full personality and strengthen their appreciation for human rights.
+• d.4. Students will be educated in a holistic manner, taking into account their interests and 
+ensuring that their particular needs are met. This includes ensuring their physical, 
+emotional and mental well-being. […].
+• d.1. The student is the sole reason for the existence of the educational system and the 
+teacher is its main resource. All regulations must advance this goal and must not in any 
+way hinder it. The secretary must thus state this in the regulations and circular letters. 
+[…].
+Law 85 -2018, as amended, known as the "Puerto Rico Education Reform Act" established in 
+article 1.02 - Declaration of public policy that:
+(IDEA) of 2004 and the Rehabilitation Act of 1973, as amended, set forth regulations for 
+services provided to students with disabilities. Services must be consistent with the provisions 
+of these, as applicable.
+Act 51-1996, as amended, known as the " Individuals with Disabilities Education Improvement 
+Act "
+The Carl D. Perkins V, Career and Technical Education Improvement Act of 2006, as amended, 
+provides funding and regulations for the design and development of occupational and technical 
+programs. The purpose of this act is to broadly develop the academic, occupational, and 
+technical skills of secondary students enrolled in schools that offer these programs.
+2
+LEGAL BASIS
+
+Regulation No. 9193 of July 9, 2020, known as the "Regulations of Elementary and Secondary Schools of the 
+Department of Education of Puerto Rico", contains the regulations on: admission of students, school organization, 
+learning assessment, grade registration and grading system, study plan and promotion requirements, honor roll 
+celebration, achievement and graduation day, teaching and learning planning, and School Excellence Design (DEE) 
+in regular and occupational schools.
+Act No. 2 of 2019, as amended, known as the “Educational Continuity Act in the Event of Force Majeure Emergencies 
+in the Public Education System of Puerto Rico,” provides for the creation of the process to be followed to avoid the 
+interruption of the learning process of our students in cases of emergencies declared as such by the Governor of 
+Puerto Rico and which cause the suspension of classes in the system; and for other related purposes.
+3
+
+The Puerto Rico Department of Education aspires to be an effective instrument for 
+the construction of a just and democratic society, cultivating ethics, solidarity and 
+social awareness. It also aims to be a dynamic unit of social change, capable of 
+explicitly developing the attitudes, skills and knowledge that prepare students 
+competently and creatively to face the challenges of the modern world. It aims to 
+respond to the varied needs and talents of students, diversifying offerings with 
+creative learning and assessment alternatives, both during regular and extended 
+hours.
+Recognize the importance of developing knowledge and academic skills, in harmony 
+with the emotional and social development of the student.
+Vision
+VISION AND MISSION
+To ensure free, non-sectarian education that develops the attitudes, skills and knowledge of all 
+students to function successfully in a globalized labor market and competently and creatively in 
+accordance with the challenges of the modern world, as independent, lifelong learners, 
+respectful of the law and the natural environment and capable of contributing to the common 
+good.
+PROGRAMMATIC GOALS
+Mission
+GOAL 2.
+Strengthen technological infrastructure to ensure the teaching-learning process and data collection.
+GOAL 3.
+GOAL 4.
+GOAL 1.
+Empowering school principals and teachers to make meaningful changes in their communities.
+Integrate the participation of parents or guardians in the student's holistic education process.
+Improve the academic achievement of all students.
+4
+FUNDAMENTALS OF DEPR
+
+Washington OSPI, 2024a).
+). This
+PURPOSE OF AI INTEGRATION WITH HUMAN-CENTERED APPROACH
+approach puts students, teachers and educational staff at the centre of the process, ensuring that 
+AI serves to personalise teaching, improve well-being and support learning, always respecting the 
+dignity, privacy and autonomy of each individual
+(Valenzuela, S.; Contreras, A. & Rivera E.; 20242 ). AI should be used to enhance human 
+capabilities, offering feedback, resources and analysis that empower educators to make informed 
+decisions and help each student develop their full potential. In addition, it is essential that AI-based 
+decisions are always accompanied by human reflection and judgment, promoting ethical, inclusive 
+and equitable use that strengthens the well-being and integral development of all members of the 
+educational community.
+The DEPR approach to integrating AI technologies is based on using technology as a tool that 
+enhances, but does not replace, human intelligence and creativity, therefore, it is human-centered 
+(Washington OSPI, 2024a
+APPROACH TO AI INTEGRATION
+The purpose of integrating artificial intelligence (AI) with a human-centered approach into the 
+education system is to enhance the capabilities of students, teachers, and other employees to 
+promote a more inclusive, equitable, and personalized education. Likewise, the goal is to use AI as 
+a tool that supports, rather than replaces, creativity, critical thinking, and human judgment, allowing 
+everyone who works at the DEPR to contribute, from each role, to optimize educational services 
+so that students reach their full potential.
+1
+Promote physical, mental, emotional and social health through the services of the biopsychosocial 
+model.
+2 https://repository.uaeh.edu.mx/revistas/index.php/sahagun/article/view/12574
+GOAL 5.
+Achieve administrative quality through decentralization of the system, the use of data for decision-
+making, effective use of the budget and a dynamic and efficient management system that manages 
+operational, academic and fiscal processes in which performance, effectiveness and satisfaction 
+indicators are used.
+5
+GOAL 6.
+1 https://ospi.k12.wa.us/sites/default/files/2024-07/comprehensive-ai-guidance-accessible-format_0.pdf
+
+3. Promote the norms and values of digital citizenship and responsibilities
+9. Promote responsible use of AI technology.
+of knowledge.
+8. Develop soft skills as key elements for collaboration, teamwork, academic and work performance, as well 
+as well-being.
+7. Develop critical and creative problem-solving skills using AI to support exploring new ways 
+of learning and thinking, without being fully dependent on technology.
+2. Provide AI technology literacy to students and employees so that they understand the 
+concepts, applications, and implications in various areas
+1. Raise awareness about the use of AI in the entire school community.
+6. Provide staff, according to their role, with tools that allow them to improve their 
+performance, optimize management in their workspace and make informed decisions 
+based on data, without losing sight of human judgment.
+AI INTEGRATION OBJECTIVES WITH A HUMAN-CENTERED APPROACH
+individual skills and pace of each student or employee.
+This approach also ensures that AI is used ethically and safely, respecting the privacy and well-
+being of all members of the educational community to ensure that technology is used to improve 
+learning experiences and prevent inequalities or technological dependency. Ultimately, the 
+intention is for AI to serve to enrich the educational process and prepare students to face a future 
+in which they can collaborate with technologies in a critical and responsible manner.
+5. Personalize learning by adapting educational experiences to needs,
+that avoid bias and discrimination.
+4. Respect privacy and security by establishing and complying with ethical and fair standards
+inherent to this.
+6
+
+Reactive AI
+Predictive AI
+What are the types of AI?
+What is AI?
+Generative AI
+AI has achieved significant development in recent 
+decades, impacting multiple areas, from education to 
+medicine and industry.
+According to the briefing paper Bringing AI to School: Tips for School Leaders (AASA, 2023), 
+there are types of AI:
+In education, for example, AI facilitates personalized 
+learning, enables the creation of intelligent tutoring 
+environments, and improves efficiency in school 
+administration (Government of the Canary Islands, 2024).
+Artificial Intelligence (AI) is a branch of computer 
+science that is dedicated to creating systems and 
+machines capable of performing tasks that normally 
+require human intelligence (AASA, 20233 ). These 
+tasks include pattern recognition, decision making, 
+language understanding, learning, and problem 
+solving. Through algorithms and models, AI imitates or surpasses human capabilities in certain 
+functions, allowing it to adapt and improve its performance based on the data with which it is 
+trained. There are different types of AI, from reactive and predictive systems, to the most 
+advanced ones such as generative AI, which can create original content from learned patterns 
+(AASA, 2023 and Government of the Canary Islands, 20244 ).
+Despite its potential, its implementation entails ethical 
+and social challenges, such as data privacy and equity in access to technology, so its 
+responsible and safe use is crucial to maximize its benefits.
+ARTIFICIAL INTELLIGENCE
+4https://www.gobiernodecanarias.org/cmsweb/export/sites/educacion/web/_galerias/descargas/otros/2024_02_29_guia_ia_en_educacion.pdf
+3 https://www.aasa.org/docs/default-source/advocacy/bringing-ai-to-school-tips-for-leaders.pdf
+AI ranges from systems that perform tasks 
+like recommending movies or auto-
+correcting typos, to more advanced forms 
+that can generate new content or predict 
+future outcomes.
+AI is used to perform tasks such as 
+understanding language, recognizing 
+patterns, or making decisions.
+7
+
+3. Generative AI- It is an advanced type of artificial intelligence that creates new content, such as text, 
+images, music, or videos, from the patterns it has learned from large volumes of data. Unlike other 
+types of AI that only analyze or predict, generative AI is capable of generating original creative 
+products based on the data it has been trained with. An example of generative AI is models such as 
+ChatGPT or MS Copilot, which can write coherent texts in response to questions, or tools such as 
+DALL-E, which create images from textual descriptions. This technology has revolutionized fields 
+such as digital art, content creation, and education, although it poses challenges regarding intellectual 
+property and
+5 https://tech.ed.gov/files/2023/05/ai-future-of-teaching-and-learning-report.pdf
+2. Predictive AI - This is a type of artificial intelligence that uses historical data and previous patterns to 
+anticipate future events or behaviors. It works through algorithms that analyze large volumes of 
+information to identify trends that allow for highly accurate predictions. This type of AI is common in 
+systems such as content “recommenders” on streaming platforms or risk assessments in the financial 
+sector, where it is anticipated which content, products, or services might interest a user based on their 
+previous behavior. Predictive AI is widely used in sectors such as marketing, medicine, and education 
+to optimize decisions and personalize experiences (AASA, 2023 and USDE Office of Educational 
+Technology, 20235 ).
+6 https://unesdoc.unesco.org/ark:/48223/pf0000389227
+A common example of reactive AI is virtual assistants such as Alexa or robot vacuum cleaners, which 
+execute programmed actions based on received commands or detected conditions, but cannot 
+improve or adjust their performance over time (AASA, 2023).
+the ethical control of its use (AASA, 2023; UNESCO, 20246 and García-Peñalvo, FJ, 20247 ).
+These machines operate in real time and make decisions based solely on the information they have 
+at the moment, without making future predictions or adaptations.
+1. Reactive AI- It is a type of artificial intelligence designed to respond to specific stimuli or situations 
+without the ability to learn or store past experiences.
+7 https://www.researchgate.net/profile/Francisco-Garcia-Penalvo
+Imgane at https:// www.ebsco.com/ es/ tecnologia/ inteligencia-artificial-ai
+8
+
+AI applications in the classroom focus on 
+personalizing learning and addressing individual 
+student needs, especially to improve the academic 
+performance of all students, including those with 
+special educational needs. First, AI enables the 
+creation of platforms and tools that adapt educational 
+content to the student’s pace and abilities, adjusting 
+difficulty levels and providing personalized feedback 
+in real time. This is critical to delivering more 
+inclusive teaching, as intelligent tutoring systems 
+can identify areas where a child or young person 
+needs additional support and suggest specific 
+activities to reinforce their learning (Jara, I. & Ochoa 
+JM, 20209 and USDE Office of Educational 
+Technology, 2023).
+For example, AI systems can assist students with hearing or visual 
+impairments by providing automatic captions or descriptions of 
+multimedia content. Additionally, AI platforms
+1. Classroom applications
+Artificial intelligence (AI) applications are profoundly transforming the way education is taught, learned, and 
+administered. It impacts the classroom, the workplace, the homes of students and employees, and life in the 
+community (Rosario-Fernández, M., 20238 and USDE Office of Educational Technology, 2023).
+adaptive. Tools such as virtual assistants and voice recognition 
+technologies enable these students to interact with content in ways that 
+align with their abilities and learning styles.
+9 https://publications.iadb.org/es/publications/spanish/viewer/Usos-y-efectos-de-la-inteligencia-artificial-en-educacion.pdf
+In the case of students with special needs, AI also plays a crucial role in facilitating access to educational 
+resources.
+through
+of the
+individual needs
+of each student.
+the
+AI
+The
+facilitates 
+personalized 
+learning tools 
+that adapt the contents to the
+9
+8 https://www.researchgate.net/publication/373392496_La_Inteligencia_Artificial_en_Educacion_Hacia_un_Futuro_de_Aprendizaje_Inteligente
+AI APPLICATIONS IN THE EDUCATION SYSTEM
+Image at https:// queondagye.com/ artificial-intelligence-
+opportunity-or-threat-in-education/
+
+Image from https:// www.shutterstock.com/ es/
+10
+AI optimizes school 
+management by automating
+processes that allow for more 
+efficient operation.
+The applications of AI in the 
+administrative field of schools and 
+central offices are diverse and allow 
+for the optimization of management 
+and decision-making processes for 
+superintendents, principals, and 
+teacher facilitators. First, AI facilitates 
+the automation of routine tasks such 
+as school data management, 
+processing of student records, 
+resource allocation, and schedule 
+planning, which frees up time and reduces the margin of error (Jara, I. & Ochoa JM, 
+2020). These tools also allow for the analysis of large volumes of data in real time, 
+providing – to managers, superintendents, principals, facilitators, and even teachers – 
+accurate information for making informed decisions, from school performance to the 
+efficient use of financial and human resources (USDE Office of Educational Technology, 
+2023).
+In regional educational offices (REOs) and central offices, AI can be used to improve 
+efficiency in managing and overseeing multiple schools. For example, AI-based systems 
+can automatically generate reports on key performance indicators, allowing educational 
+leaders to spot trends and problems before they escalate (USDE Office of Educational 
+Technology, 2023). It can also be used to optimize staff deployment, identify areas where 
+more teacher support is needed, and manage teacher professional development through 
+predictive analytics that identify teacher training needs.
+2. Applications in administrative offices
+They can generate individualized study plans, monitor each student's progress, and 
+adjust teaching strategies according to their specific needs. This contributes to significantly 
+improving their academic performance and closing learning gaps (Rosario-Fernández, 
+M., 2023 and AASA, 2023).
+In this context, with the arrival of generative AI tools, the 
+way in which administrative professionals (chief executives, 
+operations managers, superintendents, school principals 
+and teaching facilitators, administrative assistants, 
+secretaries and office workers, among others) work is 
+being significantly transformed.
+Together, these applications help improve strategic decision-making, reduce operational 
+costs, and ensure better coordination between the different areas of an educational 
+organization (Washington OSPI, 2024a).
+
+(Microsoft, 202410).
+3. Home and community applications
+receive answers quickly and accurately. In 
+the long term, the integration of AI in offices 
+will allow employees to reinvent their roles, 
+focusing on more creative and innovative 
+tasks, while AI tools take care of the more 
+mechanical or data-driven activities.
+At home, students can use virtual assistants, such as Alexa or Google Assistant, to perform quick queries, 
+organize study schedules, homework reminders, and receive immediate answers to school-related questions. 
+These tools allow students to manage their time more efficiently and 
+reinforce their learning outside of the classroom (USDE Office of 
+Educational Technology, 2023).
+In addition, these generative AI tools are facilitating collaboration and communication between teams or with 
+clients (students and their families, administrative, teaching and non-teaching staff). By generating visual and 
+textual content more quickly, staff can present ideas and results more clearly and efficiently. This not only 
+streamlines internal processes, but also improves the experience of the staff or individual who comes to seek 
+a service, as
+to
+This improves productivity by reducing the time spent on data collection and analysis tasks, allowing 
+consultants to make faster and better-informed decisions.
+work in offices. One of the biggest changes is the time saved on repetitive or administrative tasks, which allows 
+staff to spend more time on strategic and high-value activities. With tools such as MS Copilot, among others, 
+processes can be automated, for example: writing emails, preparing presentations and searching for relevant 
+information in large amounts of data.
+There are also AI-based educational platforms that offer personalized 
+learning experiences in
+AI applications at home for students and their families are designed to facilitate learning, improve time 
+management, and offer personalized support.
+10 https://www.microsoft.com/en-us/worklab/how-business-leaders-are-using-copilot-right-now
+Image at https:// tynmagazine.com/ artificial-intelligence-how-positive-is-
+it-that-AI-comes-to-our-life/
+and studies through virtual 
+assistants and adaptive 
+platforms, facilitating 
+autonomous learning.
+AI supports students in their 
+tasks
+11
+
+Image at https:// www.aarp.org/ espanol/ hogar-familia/ tecnologia/ info-2023/ educar-hijos-nietos-inteligencia-artificial.html
+11 Adaptive learning is an educational approach that uses advanced technologies, such as artificial intelligence, to personalize the teaching and learning process 
+based on each student’s needs, abilities, and progress. Through digital platforms and systems, adaptive learning dynamically adjusts content, activities, and pace 
+of instruction based on how each student interacts with the material and their performance in real time (AASA, 2023; and USDE Office of Educational Technology, 
+2023).
+They personalize educational content, based on the needs and pace of each student, which is useful for 
+those with special educational needs or who require additional reinforcement. These tools allow children 
+and young people to receive specific lessons and activities, helping them to improve in areas where they 
+are struggling, while parents can monitor their progress and receive personalized recommendations on how 
+to support learning at home (Rosario-Fernández, M., 2023; AASA, 2023 and Grezan, 202412).
+Essays or research can be a useful resource for parents when they need to better understand a topic in 
+order to support them. In this way, AI not only optimizes students' study time, but also facilitates the 
+accompaniment of families in the educational process.
+that provide virtual tutoring and adaptive learning systems11 , which
+depending on the needs and progress of each student. Examples of these are:
+facilitate learning in complex subjects. AI tools that generate and summarize content also help students 
+establish an outline for a course.
+On the other hand, families can use virtual assistants to help their children organize their study time, answer 
+quick questions, and set reminders for assignments or exams. They can also turn to AI-powered virtual 
+tutoring, which offers detailed explanations and real-time feedback to help them improve their learning.
+12 https://grezan.cl/la-inteligencia-artificial-en-la-educacion-latinoamericana-un-llamado-a-la-reflexion-y-colaboracion/
+12
+
+AI tools, such as adaptive learning platforms, adapt content and activities 
+to the individual needs of each student, offering personalized learning 
+according to their pace and learning style (UNESCO, 202313 and 
+INTEF, 202414).
+administrative tasks
+ADVANCES AND BENEFITS
+d. Automation of
+Various AI systems allow for the automation of processes such as grade 
+management, resource allocation and schedule organization, content 
+adaptation or execution tasks, which frees up time for pedagogical tasks 
+and reduces the administrative burden (Oliver, N., 202015 and UNESCO 
+& Fundación SM, 202216).
+16 https://unesdoc.unesco.org/ark:/48223/pf0000381560
+DESCRIPTION
+learning
+more efficient, equitable and accessible education for all. The advances and benefits provided by AI not only 
+improve the educational experience of students, but also optimize educational processes in general, offering new 
+opportunities for all members of the educational system.
+15 https://portal.mineco.gob.es/RecursosProducto/mineco/ministerio/ficheros/libreria/Inteligencia_artificial_naturalmente.pdf
+AI has emerged as one of the most transformative technologies in education, offering a wide range of applications 
+that are revolutionizing the way education systems are taught, learned, and managed. From personalizing learning 
+to automating administrative tasks, AI is enabling a
+a. Personalization of the
+c. Equity and inclusion for 
+students with functional 
+diversity
+efficient and personalized 
+learning
+AI facilitates access to adapted resources for students with special 
+needs in order to reduce barriers and promote more inclusive education 
+(UNESCO, 2023).
+b. Improving 
+academic 
+performance
+AI-based platforms or systems enable continuous and detailed evaluation 
+of the progress of the
+AI-based platforms or systems provide immediate feedback, helping 
+students, teachers, and families to quickly identify and correct errors, 
+which in turn contributes to improving their performance (INTEF, 2024).
+e. Evaluation of the
+13
+14 https://code.intef.es/wp-content/uploads/2024/07/Gu%C3%ADa-sobre-el-uso-de-la-IA-en-el-%C3%A1mbito-educativo- INTEF_2024.pdf
+ADVANCES AND BENEFITS OF AI IN EDUCATION
+13 https://unesdoc.unesco.org/ark:/48223/pf0000388894
+
+14
+17 https://unesdoc.unesco.org/ark:/48223/pf0000381137_spa
+Data generated by AI systems allows teachers and administrators to 
+make informed decisions about teaching strategies to improve educational 
+planning and management (UNESCO, 2023 and UNESCO & SM 
+Foundation, 2022).
+h. Support for data-driven 
+educational decision-making
+AI technologies facilitate access to online educational platforms that offer 
+automated lessons, exercises and tutorials, allowing learning anytime, 
+anywhere (UNESCO & Fundación SM, 2022).
+g. Access to resources
+digital educational
+AI tools help create personalized educational resources, adapted to the 
+characteristics and levels of students; this offers a better learning 
+experience (UNESCO, 202117).
+f. Creation and adaptation of 
+content
+students by providing real-time performance analysis and improvement 
+recommendations (INTEF, 2024).
+ADVANCES AND BENEFITS
+AI contributes to the development of soft skills such as communication 
+and teamwork through digital collaborative environments (Cardon, P., 
+202418)
+DESCRIPTION
+j. Training and professional 
+development for teaching 
+staff
+18 How AI is making soft skills more important in the workplace | World Economic Forum (weforum.org)
+AI is applied in teacher training, offering personalized training and 
+pedagogical support resources to improve their skills and effectiveness in 
+the classroom (INTEF, 2024 and UNESCO & Fundación SM, 2022).
+i. Promotion of 
+critical and creative 
+thinking
+AI generates learning scenarios that stimulate the development of critical 
+and creative thinking by presenting students with complex problems that 
+they must solve (INTEF, 2024).
+k. Development of soft skills
+
+CHALLENGES AND RISKS OF AI IN THE EDUCATION SYSTEM
+Challenges
+According to the literature review, there are three types of challenges:
+Challenges in data privacy 
+and security
+Challenges of dependency and
+The integration of AI into the education system presents great opportunities, but also brings with it a number of 
+challenges and risks that must be carefully addressed to ensure effective, efficient, and ethical use. As AI is 
+increasingly adopted in classrooms and school management, concerns arise about equity in access, privacy 
+and security of student data, as well as the impact on the role of teachers and the development of critical skills 
+in students. Therefore, below are the challenges and risks that we as an education system must consider when 
+implementing AI in the classroom and in the workplace.
+and staff
+Ethical challenges
+student autonomy
+(UNESCO & Fundación SM, 2022). In 
+addition, it requires that staff with 
+access to personal data remember the
+different
+exacerbate
+of information- It is necessary
+1. Equal access to AI 
+technologies and connectivity- 
+AI can
+disadvantaged (UNESCO, 2023).
+existing inequalities if equitable 
+access to technology is not 
+guaranteed, especially 
+communities
+the
+he
+socioeconomic (UNESCO, 2023 & 
+INTEF, 2024).
+DEPR
+1. Data protection
+accesses
+could 
+human interaction in the
+about AI among teachers and 
+students and their families hinders 
+its effective implementation in the 
+classroom and at home (INTEF, 
+2024).
+(UNESCO, 2022 & INTEF, 2024).
+the relationship between teachers
+your main resource that facilitates 
+learning, and
+levels
+the
+2. Teaching role - AI
+students.
+in
+2. Digital divide- Inequalities in 
+access to technology and connectivity 
+limit the potential of AI to benefit all 
+students, especially exacerbating 
+educational inequalities between 
+students.
+No
+will favor the relationship
+1. Teacher professional 
+development, training of families 
+and students - Lack of adequate 
+training
+No
+education, which would affect
+However, 
+he considers the teacher as
+reduce
+and
+2. Consent to use
+ensure that students and their families 
+understand how their data is used and 
+provide informed consent
+of
+Personal data of students and 
+employees - AI in education requires 
+the use of large volumes of personal 
+data, which poses significant risks if 
+adequate protection against leaks or 
+unauthorized access is not ensured.
+15
+
+requires responsible data 
+management to avoid vulnerability
+the rights of the
+students
+(UNESCO, 
+2022), so, outside of the DEPR 
+network and the tools it provides, 
+staff must use their criticality to 
+determine the security of the AI 
+technology to be used.
+3. Responsible use of data- 
+Taking decisions
+AI-based decisions
+requirements of the FERPA19, 
+COPPA20 and CIPA21 Act .
+synergistic between the 
+teacher and AI (UNESCO, 2022).
+AI to solve problems or complete tasks could limit skill 
+development
+1. Discrimination and Exclusion- AI algorithms22 can 
+incorporate biases present in the data they were trained 
+on. This could lead to unfair decisions.
+20 Children's Online Privacy Protection Rule (COPPA): https://www.ftc.gov/legal-library/browse/rules/childrens-online-privacy-protection-rule-coppa
+16
+1. Risk of AI dependency in the student- The excessive 
+use of AI tools
+Risks
+Risk of dependency and autonomy due to over-
+reliance on AI
+Risks of algorithmic bias
+According to the literature review, there are two types of risks:
+Ethical challenges
+and staff
+Challenges in data privacy and 
+security
+Challenges of dependency and 
+autonomy of students
+Family Educational Rights and Privacy Act (FERPA): https://studentprivacy.ed.gov/sites/default/files/resource_document/file/Ferpa-for-parents-spanish.pdf
+Image at https:// news.microsoft.com/ en-us/ 7-ways-ai-can-take-business-
+management-and-production-to-the-next-level
+21
+19
+[is%20input]
+. Children's Internet Protection Act (CIPA): https://www.fcc.gov/consumers/guides/childrens-internet-protection-act
+22 «A machine learning algorithm is a set of rules or processes used by an AI system to perform tasks, most often to discover new insights and data patterns, or to 
+predict output values from a given set of input variables. Algorithms enable machine learning (ML) to learn» [IBM, (n.d.). What is a machine learning algorithm? 
+IBM. https://www.ibm.com/mx-es/topics/machine-learning- 
+algorithms#:~:text=Un%20algoritmo%20de%20aprendizaje%20autom%C3%A1tico%20es%20un%20conjunto%20de%20reglas,determinado%20de%20variabl
+
+would affect the quality of teaching and 
+pedagogical decision-making (INTEF, 2024).
+students or automate tasks
+2. Risk of AI dependency on staff- 
+Educational staff are also at risk of over-
+reliance on AI for teaching, assessment and 
+management functions, as it can diminish 
+their performance in the educational process, 
+depending on their role. Although AI can 
+automate certain administrative tasks and 
+provide data analysis, over-reliance could lead 
+to a decrease in human intervention; therefore,
+2. Lack of transparency- Lack of 
+transparency in artificial intelligence (AI) 
+algorithms is one of the main risks in their 
+integration into the education system. AI 
+algorithms, which are used to personalize 
+learning, evaluate student performance, 
+and improve the quality of education, are not transparent.
+This is why it is important to find a balance in 
+the use of AI, to ensure that it is a 
+complementary tool and not a substitute for 
+the active participation of students and 
+teachers or work teams.
+Risks of algorithmic bias
+Risk of dependency and autonomy due 
+to over-reliance on AI
+Administrative systems often operate as 
+“black boxes”; that is, their internal 
+processes are not fully understandable to 
+end users, including teachers, administrators 
+or students. This opacity makes it difficult 
+to monitor and control how automated 
+decisions are made and what criteria they 
+are based on (INTEF, 2024).
+fundamentals such as critical thinking, creativity 
+and the ability to make decisions independently 
+(INTEF, 2024). When students become too 
+dependent on automated solutions, their initiative 
+to face challenges on their own is reduced, and 
+their ability to manage and direct their own 
+learning process is limited.
+unfair or discriminatory, especially in the 
+evaluation and recommendation of educational 
+content, which is why the expert eye, that is, 
+the educator, is key in their role as learning 
+facilitator (INTEF, 2024 and UNESCO & 
+Fundación SM, 2022).
+17
+
+2. Use AI tools to generate problem-solving scenarios
+9. Integrate AI tools that allow immediate feedback to customers.
+tools.
+8. Introduce virtual assistants or AI platforms that students can use
+use at home to reinforce their learning.
+1. Teach students to understand the basic concepts of AI, its applications and 
+limitations, encouraging critical and responsible use of these
+a. To integrate AI technologies into the curriculum and personalize learning
+7. Use AI technologies to offer personalized tutoring that reinforces areas where 
+students need more support to close learning gaps.
+AI offers tools that facilitate the personalization of learning. Teachers can thus adapt their 
+methodologies to the specific needs of each student, while principals and superintendents 
+can optimize decision-making and school management through data analysis and process 
+automation. Below are potential uses of AI in curriculum and educational operations that 
+highlight its potential to improve academic performance, administrative efficiency, and 
+professional development of teachers. We invite everyone to reflect on these recommendations 
+and consider them when selecting or adopting AI tools for their professional practice in an 
+ethical and safe manner. In this way, we ensure that the use of AI drives a more inclusive, 
+effective, and human-centered education.
+6. Implement AI tools that automatically adjust educational content (adaptive learning) 
+based on the pace and level of each student.
+5. Use AI tools to create adapted resources that improve accessibility and the learning 
+experience of students with special educational needs.
+4. Apply AI-powered technologies that help create differentiated activities for groups 
+with different abilities to help students work at their own pace without overburdening 
+those who need more time.
+3. Use AI-powered technologies to design assessments that are tailored to each 
+student’s needs and competencies, while always complying with FERPA, to 
+measure their individual progress more accurately.
+that promote the development of critical and creative thinking.
+students to reinforce their learning by being corrected quickly.
+18
+POSSIBLE USES OF AI IN THE EDUCATION SYSTEM
+
+4. Apply predictive analytics AI tools that help you identify patterns in student performance and anticipate 
+potential risk areas
+6. Use AI tools that issue automatic alerts when behaviors suggesting risk of depression, anxiety or other 
+emotional problems are detected.
+3. Employ AI to collect and analyze academic performance data quickly and effectively to make informed 
+academic decisions to improve student learning.
+4. Use AI resources to generate personalized reports on the emotional, social or health status of students, 
+based on data collected during interactions, always complying with FERPA.
+5. Integrate AI systems that identify patterns in student behavior, attendance, or academic performance, 
+helping to detect early signs of risk of dropping out of school, emotional problems, or academic 
+difficulties to provide timely follow-up.
+2. Use AI-powered systems to create dynamic weekly plans that fit the needs of each group, prioritizing 
+closing learning gaps.
+1. Implement AI-powered tools that automate routine tasks like grading tests, tracking student progress, 
+and generating reports.
+3. Use virtual assistants or AI tools to manage automatic reminders for meetings with students, parents or 
+school staff, to improve efficiency in managing appointments and follow-ups.
+b. To integrate AI technologies into teaching administrative work
+2. Implement AI platforms that allow continuous monitoring of student progress in different areas.
+10. Apply AI tools that promote collaboration or teamwork to encourage the development of soft skills .
+student records, always in compliance with FERPA.
+1. Use AI-powered tools to automate history management, reporting, and
+c. To integrate AI technologies into the integrated support process
+to implement more effective early intervention strategies.
+19
+
+10. Integrate platforms that use AI to mediate conflicts between students, providing impartial solutions 
+and recommendations to reduce tensions and improve school coexistence.
+c) improve self-organization, concentration and productivity in the
+b) AI-powered tools that allow students to conduct regular self-assessments of their emotional 
+well-being to facilitate the identification and communication of their support needs in time.
+b) break down large tasks or projects into smaller, more manageable steps.
+a) manage your study time, set reminders for tasks and organize your schedules.
+a) Virtual assistants who can interact with students in times of stress or crisis to provide 
+immediate emotional support.
+9. Enter:
+students to:
+8. Use AI tools that automatically manage follow-up plans for students with special needs to ensure that 
+intervention and care protocols are followed.
+14. Introduce virtual assistants or AI-based platforms that help customers
+7. Implement AI-based questionnaires and assessments to monitor students’ emotional well-being on a 
+regular basis, generating reports that allow intervention in case of detecting situations of stress or 
+discomfort.
+13. Use AI to design individualized support plans, both emotionally and physically, that include 
+personalized recommendations on healthy activities, stress management, and self-care routines.
+1. Use AI tools to automate routine administrative tasks such as record management, scheduling, and 
+report generation, among others.
+12. Apply AI tools that detect stress levels related to academic performance to carry out interventions at 
+critical moments of the school year.
+traumatic.
+d. To integrate AI technologies to improve administrative efficiency
+11. Use AI systems to collaboratively create resources and guides to help manage emotional emergencies, 
+assaults, or life-threatening events.
+process of studying.
+20
+
+Image from https:// www.shutterstock.com/ es/
+21
+5. Introduce AI enhancement to existing platforms to continuously track
+6. Use AI-based virtual assistants or chatbots23 to manage communication with parents, 
+students, and staff, providing automated responses to frequently asked questions or 
+reminders about important dates.
+staff performance tracking or professional development.
+7. Use AI to manage educational data collection and analysis to create detailed reports and 
+automatic visualizations that facilitate understanding of key results and support the 
+development of school improvement plans.
+4. Integrate AI-based platforms to manage recruitment processes,
+student attendance and academic performance, generating early alerts about absences or 
+declines in performance in order to intervene in a timely manner.
+3. Use AI to optimize the allocation of physical, human or material resources.
+2. Implement AI-powered systems to analyze large volumes of data (attendance, academic 
+performance, financial resources) and generate predictive analytics to support informed 
+decision-making and identify trends and areas for improvement.
+8. Apply AI-powered tools that analyze spending patterns and recommend adjustments to 
+school budget allocation to maximize efficiency and ensure resources are used optimally.
+9. Introduce AI-enabled technologies to gather real-time feedback from staff, students, and 
+families on administrative initiatives and processes to make quick adjustments and 
+continuously improve operational effectiveness.
+23 It is a computer program that simulates a conversation with human end users [IBM, (sf). What is a chatbot? IBM. https://www.ibm.com/es- es/topics/
+chatbots]
+
+ETHICAL PRINCIPLES FOR THE USE OF ARTIFICIAL INTELLIGENCE
+those responsible for decisions arising from AI systems.
+use AI tools, what data is collected and shared, how it is processed, 
+for what purposes, and how the Family Educational Rights and 
+Privacy Act (FERPA) and the Children's Online Privacy Protection 
+Act (COPPA) are complied with.
+22
+ÿ AI should promote educational equity and not perpetuate existing biases that lead 
+to discrimination. All DEPR students, regardless of their socioeconomic 
+background, gender, ethnicity, abilities or disabilities, should have equal access 
+to the benefits of AI.
+1. Transparency and 
+clarity
+ÿ Therefore, OREs and schools must provide clear and accessible documentation on 
+the use of AI, ensuring that the entire educational community understands the 
+benefits, risks and implications of using the technology.
+2. Equity and non-
+discrimination
+ÿ The implementation of AI at the DEPR must be completely transparent to students, 
+teachers, families, and administrators. They must be informed about how AI is 
+implemented.
+ÿ AI technologies should therefore be regularly monitored to identify and mitigate 
+potential algorithmic biases that may favour certain groups of students over 
+others. In addition, OREs and schools should ensure that all students have 
+equal access to the technology needed to participate in AI-powered environments.
+THE THEREFORE
+BEGINNING
+ÿ AI should be used as a support tool for students, educators, and administrators, 
+not as a replacement. Educational decision-making that impacts students should 
+always be under the supervision and control of teachers and system 
+administrators, who are the
+4. Human responsibility 
+and supervision
+ÿ Therefore, OREs and schools must implement clear policies on the collection, 
+storage and use of student data, ensuring that these are only used for 
+educational purposes and that they are managed securely and responsibly 
+within the DEPR network.
+3. Privacy and data 
+security
+ÿ Protecting student data is a priority, so the PRDE must ensure that AI systems 
+comply with all applicable data protection regulations, such as FERPA and 
+COPPA.
+
+establish periodic monitoring and continuous evaluation mechanisms 
+to ensure that the acquired AI systems or technologies remain 
+effective and respect ethical principles. In addition, adjustments must 
+be made based on the results obtained. Likewise, guidelines must be 
+established on the technical qualities and considerations for access 
+to information in these systems.
+23
+educational communities.
+Consequently, the DEPR, through the OREs and schools, must ensure that teachers 
+receive adequate training on how to use AI tools responsibly and how to interpret the 
+results generated by AI technology.
+5. Autonomy of the
+teacher and 
+student
+ÿ Therefore, AI should serve to enhance the capabilities of teachers and 
+students, not to restrict them. Teachers, in accordance with the teacher 
+autonomy granted and defined in article 2.16 of Law 85-2018, as amended, 
+have the flexibility to adapt the results generated by AI to the particular 
+needs and contexts of their classrooms, ensuring that AI technologies 
+complement, but do not dominate, the teaching process.
+6. Charity and 
+educational improvement
+ÿ Therefore, there must always be human intervention in decisions that affect 
+the well-being of students.
+ÿ While AI can provide personalization and support, it should not limit the 
+autonomy of teachers to adjust their teaching methods or of students to 
+actively participate in their own learning.
+THE THEREFORE
+BEGINNING
+ÿ Therefore, before implementing AI technologies, OREs and schools must 
+evaluate and prioritize the clear benefits that these tools can bring in terms 
+of pedagogical efficiency, personalization of learning and reduction of 
+inequalities.
+ÿ AI technologies should be monitored and evaluated on a regular basis to 
+ensure that they continue to meet their intended educational and ethical 
+objectives.
+ÿ Therefore, the DEPR, through its Systems Office, must
+7. Evaluation
+continue
+ÿ The implementation of AI should aim to improve student learning and well-
+being, contributing to their comprehensive development. Any use of AI in 
+education should be geared towards maximizing the benefits for students 
+and
+
+DEVELOPING SOFT SKILLS INTEGRATING AI
+Adaptability and 
+flexibility
+Autonomy in 
+learning
+Resilience and 
+change 
+management
+Troubleshooting
+Effective 
+communication
+Emotional 
+intelligence
+Critical and 
+analytical 
+thinking
+Creativity
+Critical thinking 
+and 
+creativity
+24
+For employees in the education system, soft skills are essential to ensure effective 
+implementation of AI in their daily work. Skills such as
+STUDENTS: key 
+soft skills
+EMPLOYEES: 
+key soft 
+skills
+The increasing integration of AI into the education system is transforming both the way 
+students learn and the way teachers and other employees manage their duties and 
+responsibilities. While AI offers countless benefits, such as personalizing learning and 
+streamlining administrative tasks, it also poses a fundamental challenge: the need to 
+strengthen soft skills. These skills, which include creativity, critical thinking, emotional 
+intelligence, and adaptability, are essential for both students and employees to make the 
+most of technological tools without losing sight of their integral human development. In this 
+context, developing these soft skills is not only a competitive advantage, but a crucial 
+necessity in education and at work.
+empathy and proper emotional management (Spencer, J., 2024a & Skill Cycle, 2024). In 
+addition, adaptability and flexibility allow employees to quickly adjust to new technological 
+tools and processes, while maintaining a focus on student well-being and administrative 
+efficiency (Marr, B., 2020).
+Effective communication and emotional intelligence are vital 
+to managing technological change without compromising human interaction in schools. Since 
+AI can automate many routine tasks, it is important for employees to focus on areas that 
+require human judgment,
+For students, soft skills are equally important to prepare them for an increasingly automated 
+environment. While AI can facilitate access to information and personalized learning, students 
+must develop skills such as autonomy and critical thinking to be responsible for their own 
+learning (Training Industry, 2023 & Skills You Need, 2024). Creativity and problem-solving 
+are also key, as students are more likely to be able to use their skills to their advantage.
+Collaboration
+
+25
+as a complementary tool, without losing sight of the importance of the
+Another crucial aspect is the importance of collaboration in the context of AI. Even though 
+technology enables individualized learning, teamwork skills remain critical for both employees 
+and students. AI cannot replicate the human ability to collaborate effectively in diverse teams, 
+and this is where soft skills such as communication and empathy play a central role (Spencer, 
+J., 2024a World Economic Forum, 2024). The DEPR is an educational system that values 
+these skills, therefore, employees and students can use AI technologies
+Students must learn to question information generated by AI and use it to generate innovative 
+solutions. Without these skills, students run the risk of becoming overly dependent on 
+technology without developing the cognitive skills necessary to meet real-world challenges 
+(Spencer, J., 2024a).
+In conclusion, the integration of AI into the education system raises the need to develop and 
+strengthen soft skills in both employees and students. These soft skills not only improve the 
+effectiveness in using technology, but also ensure that the educational approach is human-
+centered. Critical thinking, creativity, collaboration, and emotional intelligence are skills that 
+allow us to take full advantage of the benefits of AI, while preparing individuals for a future in 
+which human competencies will be more valuable than ever. As we move towards a more 
+digital education system, soft skills become the essential bridge between technology and 
+comprehensive human development.
+human interactions.
+
+GENERATIVE AI AND POWERFUL QUESTION ASKING
+Image from https:// www.shutterstock.com/ es/
+Asking powerful questions is a key 
+skill to fully harness the potential of 
+generative AI. Questions that are 
+clear, specific, and geared toward 
+exploring complex concepts, problem-
+solving, or critical analysis allow AI to 
+offer richer, more detailed answers. 
+For example, instead of simply asking 
+“What is climate change?” a powerful 
+question would be “How does climate 
+change affect ecosystems in different 
+regions, and what measures can 
+mitigate these effects?” The latter 
+question not only elicits a more 
+complex and nuanced response, but 
+also invites the student to critically 
+reflect on the topic.
+Despite the advantages that generative AI offers in education, it is essential that learning does not depend exclusively 
+on these technologies. Unmediated study
+of
+Generative AI, which includes models such as text generators and image creators, has shown immense potential to 
+transform the education system. Its ability to produce original content, from detailed responses to interactive 
+activities, allows students, teachers, and other staff to access unlimited resources that enhance learning, teaching, 
+or work. However, to maximize its effective use in the educational environment, it is essential that all of them learn 
+to ask powerful questions. Well-structured questions not only optimize the results generated by AI, but also promote 
+deeper and more meaningful learning.
+When students learn to ask questions that explore multiple perspectives or scenarios, they develop deeper thinking 
+that is geared toward solving complex problems. Generative AI, then, becomes a valuable tool that not only offers 
+information, but guides students in the process of learning how to learn, exploring ideas more autonomously and 
+creatively.
+The strategic use of powerful questions also helps students develop important skills such as synthesis, critical 
+analysis, and creativity.
+26
+
+On the other hand, in the context of non-teaching work, asking powerful questions makes it 
+possible to optimize the use of AI to improve administrative efficiency and strategic decision-
+making. By asking clear and well-structured questions, administrators and school leaders can 
+obtain more accurate and relevant information on key aspects of resource management, staff 
+distribution, student performance and, based on these, request predictive analysis. Moreover, 
+asking powerful questions in this area could anticipate problems and solve them before they 
+become major challenges.
+In the context of teaching, asking powerful questions also enables educators to use 
+generative AI to create personalized and adaptive resources. By asking detailed questions, 
+teachers can come up with ideas for differentiated activities, personalized assessments, and 
+support materials that fit the specific needs of each group of students. This not only maximizes 
+the use of generative AI, but also enables more effective, student-centered teaching, 
+promoting more equitable and personalized learning.
+Technology remains essential to the comprehensive development of all members of the 
+education system. Formulating powerful questions should not be contingent on technology, 
+but should foster a thinking process that students, teachers, and other staff can apply 
+independently of AI. Learning or studying without technology strengthens everyone’s ability 
+to research, analyze, and reflect independently, skills that are fundamental to their academic 
+and personal development.
+This type of powerful question-based approach maximizes the value of Generative AI 
+technology tools and empowers everyone’s capacity for critical and creative thinking and 
+data-driven problem solving, while leveraging AI to improve communication and collaboration 
+within the institution.
+27
+Image from https:// www.shutterstock.com/ es/
+
+AI offers the potential to transform teaching, but its success 
+depends on being properly trained, not only in the technical 
+use of the tools, but also in understanding how to apply them 
+to enhance learning and meet the individual needs of students.
+1. Fostering Innovation and Adaptability – As AI is a 
+constantly evolving technology, in order for teachers to stay 
+up to date and take full advantage of its benefits, it is crucial 
+to offer ongoing professional development that promotes 
+innovation. Teachers need to stay abreast of the latest 
+developments, pedagogical strategies, and best practices to 
+effectively integrate AI.
+Below are key reasons why professional development is 
+essential in integrating AI into education.
+Professional development is critical to ensure that educators 
+effectively integrate AI into their daily teaching practice.
+continuous updating in AI applied to education.
+2. Personalization of learning and improved academic performance – One of the biggest benefits of AI is its 
+ability to personalize learning based on the needs and styles of each student. However, for this personalization 
+to be effective, teachers must be trained in how to interpret the data generated by AI and how to adjust their 
+teaching methods accordingly.
+a. Core themes: pedagogical innovation, use of emerging technologies,
+Leadership and management 
+of technology in institutions
+Evaluating and monitoring the 
+impact of AI on teaching
+Collaboration and professional 
+learning networks
+28
+Promoting equity and inclusion in the 
+classroom
+Digital literacy and ethics in the use 
+of AI
+Personalizing learning 
+and improving academic 
+performance
+Promoting innovation and adaptability
+THE IMPORTANCE OF PROFESSIONAL DEVELOPMENT
+IN THE USE OF AI
+AI 
+professional 
+
+4. Digital literacy and ethics in the use of AI – It is essential that teachers not only 
+know how to use AI, but also understand the ethical implications of its use. AI can 
+raise questions about data privacy, human control, and fairness. Therefore, teachers 
+must be trained to address these issues in an informed and ethical manner.
+5. Leadership and management of technology in institutions – In addition to training 
+teachers, it is important that school administrators receive support to lead the 
+implementation of AI in their institutions. Administrators must be able to create an 
+enabling environment for the adoption of technologies, as well as ensure that teachers 
+have the necessary support and that infrastructures are adequately designed to 
+integrate AI.
+a. Core issues: equity in access to technology, inclusive strategies, reducing 
+learning gaps through AI, attention to students with special needs.
+3. Promoting equity and inclusion in the classroom- AI has the potential to reduce 
+inequalities in education by offering tools that support students with diverse abilities 
+and socioeconomic backgrounds. However, it is critical for teachers to understand 
+how to use AI inclusively and ensure that it is accessible to all.
+a. Core topics: ethics in the use of AI, data protection and privacy, digital rights 
+of students, evaluation of biases in algorithms.
+that all students, regardless of their abilities and resources, have access to the 
+benefits that technology offers.
+a. Core topics: personalization of learning, analysis of educational data, 
+adjustment of pedagogical strategies based on AI information.
+6. Evaluating and monitoring the impact of AI on teaching – To ensure that AI 
+integration is successful, it is essential that educators and administrators have the 
+tools to monitor and evaluate its impact. This includes the ability to measure how AI 
+tools are affecting student performance and make adjustments to instructional 
+practices as needed.
+a. Core issues: technology management, AI implementation policies,
+educational leadership in the digital age.
+29
+
+can exchange ideas and learn from their colleagues.
+Finally, we remind everyone that professional development begins with self-education. We 
+invite everyone to review the reference list in this document and begin their study process.
+7. Collaboration and professional learning networks – AI training should not be a one-
+off event, but rather a continuous learning process. Creating collaborative networks 
+between teachers allows them to share their experiences and best practices in using 
+AI. Teachers should have access to forums and discussion groups where they can
+a. Core topics: assessing the impact of AI, analyzing educational outcomes, 
+continuous monitoring and adjustments in AI implementation.
+Professional development in the use of AI in education is essential for teachers and 
+administrators to be able to take full advantage of the potential of these tools. This should be 
+adapted to the specialty of each staff member, according to their position and responsibilities.
+a. Core themes: professional learning networks, teacher collaboration, peer 
+mentoring and support, soft skills development , and AI.
+30
+
+A human-centred approach ensures that AI is used as a tool to empower, not to replace, the 
+development of skills, attitudes or the execution of tasks. This means that technology must 
+always support and respect human capabilities, while fostering critical thinking, creativity and 
+autonomy. AI can facilitate teaching, but it is crucial that educators remain the primary guides 
+of learning, using technology to complement, not displace, their pedagogical role. This 
+balance will ensure that AI truly serves to enrich the educational process and not create an 
+over-reliance on technology.
+In this regard, it is vital that educational policies on AI are designed with a strong commitment 
+to the common good. This means that all AI applications in the education system must focus 
+on improving the educational experience of students and teachers, ensuring that their rights 
+and dignity are respected. Data-driven decisions and the use of advanced technologies must 
+be guided by principles of justice, equity and inclusion, so that every student or employee 
+has the opportunity to benefit from technological advances, regardless of their socioeconomic 
+background.
+The future of AI in education also involves a collective responsibility to address ethical 
+challenges such as equity in access, data privacy and transparency of algorithms. While AI 
+has the potential to close educational gaps, there is a risk that it will widen inequalities if 
+equitable access to the technology is not guaranteed. Furthermore, handling large volumes 
+of students’ personal data requires a rigorous approach to protecting privacy and security. 
+Transparency in the functioning of algorithms will be essential to avoid bias and ensure that 
+AI-based decisions are fair and equitable.
+The continued evolution of AI promises to have an ever-deepening impact on the education 
+system, opening up new opportunities to personalize learning, optimize processes, and 
+improve academic outcomes. As the technology advances, we are likely to see greater 
+integration of generative AI, adaptive learning, and predictive analytics tools into classrooms 
+and administrative offices. These technologies will enable educators to deliver more dynamic 
+and personalized learning experiences, while administrators will be able to make more 
+informed and efficient decisions. However, this evolution must be accompanied by a firm 
+commitment to ethical and human-centered use.
+In conclusion, the evolution of AI in education has the potential to radically transform the 
+educational system, by offering new tools to personalize the
+31
+CONCLUSION
+
+learning and improving administrative management. However, this development must be 
+accompanied by an ethical and human-centred approach, which at the same time guarantees 
+that technology serves to enhance human capabilities and promote the well-being of the 
+entire educational community. Only in this way can we ensure that AI in education effectively 
+contributes to the common good and to the construction of a more just and inclusive society.
+32
+Image from https:// www.shutterstock.com/ es/

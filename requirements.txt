@@ -1,0 +1,35 @@
+# Core
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# PDF processing
+pymupdf>=1.23.0          # PDF text + hyperlink extraction (import as fitz)
+pdfminer.six>=20221105   # Fallback PDF text extraction
+
+# NLP + text processing
+nltk>=3.8.1
+scikit-learn>=1.3.0
+datasketch>=1.6.4        # MinHash LSH for fast similarity
+
+# Citation extraction
+requests>=2.31.0         # Crossref API calls
+habanero>=1.2.3          # Crossref Python wrapper
+
+# Network analysis
+networkx>=3.1
+python-louvain>=0.16     # Community detection
+
+# Qualitative coding / IRR
+krippendorff>=0.6.1      # Krippendorff's alpha for multi-coder IRR
+scikit-learn>=1.3.0      # Cohen's kappa via sklearn.metrics
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.15.0
+
+# Utilities
+tqdm>=4.65.0             # Progress bars
+python-dotenv>=1.0.0     # Environment variables
+openpyxl>=3.1.0          # Excel I/O for coding templates

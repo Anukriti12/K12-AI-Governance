@@ -1,0 +1,21 @@
+POLICY DIFFUSION VALIDATION CANDIDATES
+============================================================
+
+Top 10 most similar pairs:
+state1       state2  similarity earlier_state  time_gap_days
+  Utah WestVirginia      0.1172  WestVirginia            139
+    MS           NC      0.0234            NC            292
+    MA           MS      0.0156            MA            306
+    AK         Utah      0.0156            AK             30
+    MA           NC      0.0156            MA             14
+    AK           LA      0.0156            LA             48
+    GA           MI      0.0156            MI             78
+    NC           NV      0.0078            NC            244
+    MN           NV      0.0078            MN             44
+    GA           LA      0.0078            LA            170
+
+Need to review each pair and mark as:
+  Y = True borrowing (substantive text reuse)
+  N = False positive (common topic, not borrowing)
+  U = Unclear
+

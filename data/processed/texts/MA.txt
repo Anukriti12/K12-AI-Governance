@@ -1,0 +1,2463 @@
+Massachusetts 
+Guidance for Artificial 
+Intelligence in K–12 
+Education 
+
+Acknowledgements 
+2 
+Welcome and Acknowledgements 
+Massachusetts Guidance for Artificial Intelligence in K-12 Education is designed to support district leaders in creating and 
+refining implementation guidance as well as creating or refining AI-related policies. Grounded in the Commonwealth’s 
+educational vision1, it offers a foundation for developing local guidance and policies while training educators, responsibly 
+integrating AI tools, strengthening AI literacy and building adaptive systems that evolve with emerging technologies. 
+The Massachusetts Department of Elementary and Secondary Education’s Offices of Education Technology (OET) and 
+Digital Literacy and Computer Science as well as our AI Task Force partnered with ISTE+ASCD to develop this guide 
+for district leaders in Massachusetts. We extend our gratitude to the AI Task Force members for bringing their knowledge, 
+perspective, and needs to the development process. 
+DESE TEAM MEMBERS 
+Andréa Coté, CETL, Assistant Director of EdTech 
+Jackie Gantzer, Director of EdTech and School Support 
+Alva Laster, Digital Literacy and Computer Science Program Coordinator 
+Paula Moore, Digital Literacy and Computer Science Content Lead 
+Greg Kulowiec, AI Consultant 
+AI TASK FORCE MEMBERS 
+Kate Carbone, Salem Public Schools 
+Joe Kidd, Norwood Public Schools 
+Chris Parker, Gateway Regional 
+Ruiz Clark, Brookline Public Schools 
+Kate Kinsman, Landmark School 
+Kate Olender, Lenox Public Schools 
+Brad Crozier, Sudbury Public Schools 
+Heather Leonard, Manchester Essex Regional 
+Elena Schuck, Dennis-Yarmouth Regional 
+Rayna Freedman, Mansfield Public Schools 
+Sonia Mitchell, Springfield Public Schools 
+Allen Wang, KIPP Academy Charter School 
+Haruna Hosokawa, Boston Public Schools 
+Jennifer Mullin, Nauset Public Schools 
+We appreciate the valuable feedback provided by additional DESE team members and educators representing 
+organizations from across Massachusetts. Furthermore, we thank Alan Coverstone and Tara Nattrass for leading us 
+through the drafting and development of this resource. 
+Together, we are moving forward to support safe, ethical, and equitable integration of AI in education focused on 
+enhanced educational outcomes and opportunities for all students across Massachusetts. 
+1 
+Johnston, R. d. (2024). Overview of DESE’s educational vision & catalog of aligned supports. Retrieved April 9, 2025, from https://www.doe. 
+mass.edu/commissioner/vision/vision-supports.pdf 
+
+contents 
+3 
+Contents 
+Overview 
+document At A glance 
+4 
+Guidance 
+Foundations 
+Understanding Artificial Intelligence in education 
+6 
+Principles for ethical AI Use 
+10 
+Implementation 
+Using this document: organizing for Action 
+14 
+Implementation Framework for schools and districts 
+19 
+AI-Integration 
+equity and AI: Addressing Harmful Bias and Access 
+24 
+legal Foundations for AI Use 
+29 
+AI literacy: teaching about AI 
+35 
+AI literacy: teaching with AI 
+42 
+Academic Integrity 
+49 
+district operations 
+55 
+conclusion 
+61 
+Supplemental Checklists and Tools 
+Appendix: district AI Integration Potential Actions checklists 
+63 
+supplemental Resources citations 
+73 
+This document is intended to support districts that choose to explore or implement AI in their schools. 
+The Department is not recommending or requiring the use of AI in schools—those decisions remain with 
+local leaders. Rather, this guidance is designed to help districts that opt to move forward with AI develop 
+thoughtful, responsible, and equitable approaches. Grounded in the Commonwealth’s educational vision, it 
+offers a foundation for local policy development, educator training, AI literacy, and the creation of adaptive 
+systems that evolve alongside emerging technologies. 
+
+docUment At A glAnce 
+4
+Document At A Glance 
+sectIon 
+wHAt’s In tHIs sectIon 
+1. Understanding Artificial Intelligence in Education 
+Provides definitions of AI types and discusses their 
+relevance in educational settings including current 
+landscape considerations. 
+2. Principles for Ethical AI Use 
+Introduces five core principles for ethical AI use 
+and offers guidance for applying them in decision-
+making. 
+3. Using this Document: Organizing for Action 
+Explains how to use the guidance document 
+effectively, emphasizing alignment with district 
+priorities and long-term change processes. 
+4. Implementation Framework for Schools and Districts 
+Offers a structured framework to guide phased AI 
+implementation and leadership team formation. 
+5. Equity and AI: Addressing Harmful Bias and Access 
+Discusses strategies for ensuring equitable access, 
+addressing bias, and promoting inclusivity in AI 
+use. 
+6. Legal Foundations for AI Use 
+Highlights key legal considerations for AI 
+implementation, including privacy, accessibility, 
+and compliance with state and federal laws. 
+7. AI Literacy: Teaching ABOUT AI 
+Outlines competencies for understanding and 
+critically engaging with AI across all educational 
+roles. 
+8. AI Literacy: Teaching WITH AI 
+Provides strategies for using AI tools in teaching 
+and learning to enhance engagement and creativity. 
+9. Academic Integrity 
+Focuses on maintaining integrity in academic 
+work including considerations around authorship, 
+citation, and ethical AI use. 
+10. District Operations 
+Addresses the integration of AI into district 
+operations such as budgeting, staffing, and 
+resource management. 
+
+sectIon 
+Understanding Artificial 
+Intelligence in education 
+
+UndeRstAndIng ARtIFIcIAl IntellIgence In edUcAtIon 
+6 
+Understanding Artificial Intelligence in Education 
+INTRODUCTION 
+Artificial Intelligence (AI) is no longer a distant possibility—it’s a present reality, increasingly embedded in the tools, 
+systems, and decisions shaping education. Educators and students are already encountering AI through everyday platforms 
+used for instruction, communication, and operations. This rapid integration of AI brings both promise and complexity, 
+requiring thoughtful, ongoing leadership from schools and districts throughout Massachusetts as these technologies offer 
+the potential to shift current practices and future needs of students and educators. 
+WHY THIS MATTERS 
+AI presents exciting opportunities but also significant risks if implemented without understanding and intentionality. As 
+with past waves of technology, the promise of innovation will be weighed against equity concerns, ethical implications, 
+and system readiness. This guidance supports leaders in balancing those trade-offs responsibly. From personalized 
+learning applications to school and system operations, AI is increasingly embedded in the educational ecosystem. For 
+district leaders, this means that AI is becoming a powerful and evolving feature affecting multiple decisions. 
+As AI capabilities grow and we offer guidance around its use, the need to understand what AI is, and what it isn’t, 
+becomes more urgent. This section offers foundational awareness and background knowledge for district leaders, 
+educators, students, and community members. It defines AI, clarifies the different types of tools, and introduces early 
+implications for classroom use, guidance and policy development, and educational equity. 
+WHAT IS AI? 
+AI refers to computer systems that are designed to perform tasks that typically require human intelligence. These 
+include recognizing speech, processing language, analyzing data, detecting patterns, making predictions, generating new 
+content—and increasingly, taking action based on that information. In educational contexts, AI tools may help personalize 
+instruction, streamline teacher tasks, improve accessibility, automate scheduling or resource allocation, and support 
+decision-making. As these systems grow more autonomous, they also raise important questions about equity, privacy, 
+accuracy, and control. 
+AI is: 
+• 
+A tool to support human decision-making. 
+• 
+An evolving technology that requires active oversight. 
+• 
+Capable of pattern recognition and rapid content creation. 
+• 
+A system that can reinforce harmful bias if not carefully designed and used. 
+AI can be broadly described according to its functions: 
+PREDICTIVE AI 
+These tools analyze past data to forecast likely outcomes or make recommendations. Examples of use in schools: 
+- 
+Predicting whether students are on track to graduate. 
+- 
+Recommending learning pathways based on student performance data. 
+- 
+Identifying students who may benefit from intervention. 
+
+UndeRstAndIng ARtIFIcIAl IntellIgence In edUcAtIon 
+7 
+GENERATIVE AI 
+Generative AI tools produce new content based on patterns in large data sets. These tools respond to user prompts 
+with outputs like essays, code, summaries, feedback, images, videos, or music. Examples of use in schools: 
+- 
+Assisting students in drafting writing or brainstorming ideas. 
+- 
+Helping teachers generate rubrics, lesson plans, or instructional materials. 
+- 
+Translating text or generating content for multilingual learners. 
+AGENTIC AI 
+Agentic AI tools go beyond predicting or generating—they act. These tools can make decisions, take steps toward a 
+goal, and continuously adapt based on new information. Examples of use in schools (emerging): 
+- 
+An AI tutor that adjusts a student’s learning plan automatically. 
+- 
+A virtual assistant that schedules meetings or rearranges lessons. 
+- 
+Systems that optimize bus routes, staffing, or classroom usage in real-time. 
+Many tools used in schools today combine multiple types of AI. For example, a platform might use predictive AI to 
+assess learning gaps, generative AI to suggest personalized content, and agentic AI to adjust pacing—all behind the 
+scenes. 
+Note on Definitions: The definitions in this document are intended as working descriptions, not fixed technical standards. As AI 
+evolves, so will the language we use to describe it. What matters most is not whether a tool “counts” as AI, but how it is used, 
+what data it relies on, and how its outcomes affect teaching, learning, and equity. 
+PREDICTIVE 
+GENERATIVE 
+AGENTIC 
+WHAT AI IS NOT 
+As district leaders develop guidance and policies, it’s important to clearly communicate what stakeholders should—and 
+should not—expect from AI in education. 
+AI is NOT: 
+• 
+A replacement for educators or human relationships. 
+• 
+A perfect or self-correcting system. 
+• 
+Able to understand context, nuance, or ethics like a human. 
+• 
+Automatically neutral or fair. 
+
+UndeRstAndIng ARtIFIcIAl IntellIgence In edUcAtIon 
+8 
+PREPARING FOR AN AI-EMBEDDED FUTURE 
+AI is becoming an embedded, often invisible component of many educational tools. Increasingly, AI is not presented as a 
+standalone product, but as a built-in feature shaping how platforms function. Common examples include: 
+• 
+Smart recommendations in learning platforms - personalized study paths or content suggestions based on 
+learning progress and preferences 
+• 
+Automated writing feedback - guided suggestions for improving grammar, content, and clarity of writing 
+• 
+Adaptive assessment - quizzes that adjust difficulty based on student responses to better gauge understanding 
+• 
+Real-time translation - instant conversion of spoken or written language to support multilingual communication in 
+classrooms 
+• 
+Scheduling and resource allocation - automated tools for optimizing classroom schedules or distributing 
+instructional materials efficiently 
+As AI becomes ambient—quietly influencing how information is delivered, analyzed, and assessed—it also becomes 
+harder to monitor, govern, and explain. This introduces significant risks: 
+• 
+Loss of transparency. Students, educators, and families may be unaware of when and how AI is shaping 
+educational experiences. 
+• 
+Lack of informed consent. Tools may collect and/or use personal data or generate outputs that affect learning 
+without clear documentation or disclosure. 
+• 
+Diminished oversight. If AI-powered features are embedded in familiar platforms, their ethical and equity 
+implications may be overlooked. 
+IMPLICATIONS FOR DISTRICT LEADERS AND EDUCATORS 
+• 
+Do not rely solely on AI labels. Resources focused only on identifying which tools are “AI tools” will become 
+outdated quickly. Instead, focus on how tools function, what decisions they influence, and how their outputs are 
+used. 
+• 
+Build general AI literacy. Educators, students, and families need broad, transferable skills to understand, question, 
+and critique AI-powered features, whether or not they are clearly labeled. 
+• 
+Design for transparency. Develop expectations and documentation practices that surface when AI is being used, 
+what role it played in a task or decision, and how users can assess its influence. 
+• 
+Evolve classroom practices. Assignments and assessments reflect the reality that students are learning in AI-
+integrated environments. Instead of banning tools outright, educators can help students reflect on how AI supported 
+or influenced their thinking and learning and how it is being used across various industries and disciplines. 
+• 
+Prioritize human oversight. Ensure that district policies, procurement reviews, and instructional decisions reflect 
+a commitment to human judgment, clear accountability, and ethical use—especially as AI becomes less visible and 
+more embedded. 
+
+sectIon 
+Principles for ethical AI Use 
+
+PRIncIPles FoR etHIcAl AI Use 
+10 
+Principles for Ethical AI Use 
+WHY THIS MATTERS 
+Our vision for education and AI considerations cannot be separated. AI is not a standalone initiative. It cuts across 
+instruction and assessment, operations, and communication. It changes how students engage with content, how teachers 
+design learning, and how systems make decisions. Leading through AI requires not just understanding the tools, but 
+managing the shifts they bring. It is a change management challenge as much as a technical and instructional one. 
+As districts adopt and integrate AI across instructional and operational settings, it is essential to ground all decisions as 
+well as guidance and policy in shared ethical values. These principles reflect Massachusetts’ commitment to a public 
+education system that fosters equity, transparency, trust, and human dignity. 
+When AI systems go unexamined, they can inadvertently reinforce historical patterns of exclusion, misrepresentation, 
+or injustice. The following principles are designed to guide districts in using AI as a tool that serves the core mission of 
+education—not one that undermines it. 
+DATA PRIVACY & 
+SECURITY 
+TRANSPARENCY & 
+ACCOUNTABILITY 
+BIAS AWARENESS & 
+MITIGATION 
+HUMAN OVERSIGHT & 
+EDUCATOR JUDGEMENT 
+ACADEMIC 
+INTEGRITY 
+CORE PRINCIPLES FOR AI USE IN MASSACHUSETTS SCHOOLS 
+To help anchor local policy and guidance development, the Department of Elementary and Secondary Education 
+recommends that districts adopt the following: 
+DATA PRIVACY & SECURITY 
+AI use complies with all relevant laws and policies related to student data, including FERPA and COPPA, 
+and upholds strong data governance practices. Students and families are protected from unnecessary 
+surveillance, data sharing, or automated decision-making without consent. 
+What could this look like? 
+- 
+Districts only approve AI tools vetted through a data privacy agreement process. 
+- 
+Schools teach students how their data is used when they interact with AI systems. 
+TRANSPARENCY & ACCOUNTABILITY 
+AI tools are explainable and understandable. Educators, students, and families deserve to know when AI is 
+involved in learning, grading, decision-making, or access to services. 
+What could this look like? 
+- 
+Schools inform parents when AI tools are used in classrooms through various structures as well as technology 
+use consent forms. 
+- 
+Districts maintain a public list of digital tools and describe what each one does and how it is used. 
+
+PRIncIPles FoR etHIcAl AI Use 
+11 
+BIAS AWARENESS & MITIGATION 
+AI tools are critically examined for embedded bias. Districts regularly assess whether certain groups are 
+disproportionately impacted and take proactive steps to reduce harm. 
+What could this look like? 
+- 
+The procurement process for new tools includes analysis of harmful bias. 
+- 
+Teachers engage in professional learning using tools while adopting different names and roles to observe and 
+discuss variations in responses and what that means about systemic bias. 
+- 
+Students are invited to submit examples where an AI tool produced biased, stereotypical, or culturally 
+inappropriate content. These reports help guide teacher practice and vendor conversations. 
+HUMAN OVERSIGHT & EDUCATOR JUDGMENT 
+AI supports, but does not replace, educators. Teachers bring context, empathy, and moral reasoning that no 
+machine can replicate. All AI use includes active human engagement and oversight. 
+What could this look like? 
+- 
+A teacher uses AI to draft personalized reading plans and adjusts recommendations based on a student’s 
+interest in sports or graphic novels. 
+- 
+Principals and staff who use AI to help with operational tasks, such as rostering, scheduling, or 
+communications, take care to review the outputs for accuracy, appropriateness, and quality. 
+ACADEMIC INTEGRITY 
+AI is used in ways that reinforce learning, not short-circuit it. Clear expectations guide when and how 
+students use AI tools, with an emphasis on originality, transparency, and reflection. 
+What could this look like? 
+- 
+Students include an “AI Used” section in their papers, explaining which tools they used and how. 
+- 
+Teachers explicitly teach the difference between AI-assisted brainstorming and AI-written content and clarify 
+acceptable uses on assignments. 
+- 
+Schools teach and encourage thoughtful integration of AI rather than penalizing use outright. 
+APPLYING AN EQUITY LENS 
+Throughout decision-making and policy development, district leaders can consistently ask: 
+• 
+What are the potential racial equity impacts of this decision? 
+• 
+Who benefits and who may be burdened? 
+• 
+Whose voices and experiences are being centered or left out? 
+• 
+What strategies can advance equity and prevent harm? 
+These questions are relevant in choosing tools, designing professional learning, shaping classroom use, and setting 
+district-wide norms. 
+
+PRIncIPles FoR etHIcAl AI Use 
+12 
+APPLYING THE CORE PRINCIPLES 
+These core principles are woven throughout this resource. As district leaders review each upcoming section they are 
+encouraged to return to the core principles as a checklist, filter, and compass. 
+These principles are designed to be practical. Here are some examples of how they might be used: 
+• 
+If your district is evaluating a new learning platform with AI features, ask: Does it align with these five principles? 
+• 
+If you’re developing a policy for student use of AI writing tools, ask: How do we support academic integrity and 
+human judgment? 
+• 
+If you’re designing PD for staff, ask: Are we equipping teachers to identify harmful bias and maintain student data 
+privacy? 
+BRINGING THE CORE PRINCIPLES TO LIFE 
+Consider this activity to ground your team in the principles, develop a shared understanding, and begin to apply them 
+to the work of AI integration in your district. 
+Step 1: Read the principles, definitions, and examples together and discuss: What does this principle mean to us in 
+our district? Share examples of where you are already aligned and where you need to grow. 
+Step 2: Following the discussion, ask each team member to rate your district’s current state for each principle using 
+this scale: 
+1. We haven’t started thinking about this yet. 
+2. We are beginning to explore and understand what this means. 
+3. We have some practices in place, but they are inconsistent or unclear. 
+4. We have consistent policies and practices in development. 
+5. We actively apply this principle in decision-making with ongoing evaluation and continuous improvement. 
+Step 3: Share your ratings and discuss: What does this principle look like in action for us? Where are we now? What 
+do we need to do to live this out fully? 
+
+sectIon 
+Using this document: 
+organizing for Action 
+
+UsIng tHIs docUment: oRgAnIzIng FoR ActIon 
+14 
+Using this Document: Organizing for Action 
+AI integration doesn’t happen in isolation; it intersects with and supports broader district priorities like early literacy, 
+equitable learning opportunities, and resource management. By weaving AI thoughtfully into existing initiatives, we can 
+create synergistic strategies that amplify learning outcomes and maximize the impact of our investments in education. 
+The sections of this document offer tools, scenarios, questions, and models to bring the core principles to life as districts 
+develop guidance, policies, and resources for their staff, students, and communities. As AI technologies continue to 
+evolve, anchoring decisions in these principles will help ensure they lead to a more just, inclusive, and human-centered 
+education in Massachusetts. 
+WHO SHOULD USE THIS DOCUMENT? 
+This guidance is primarily written for district leaders—superintendents, assistant superintendents, directors of teaching 
+and learning, educational technology directors, IT/data leaders, curriculum coordinators, and others involved in setting 
+policy and system-wide practices. It can also be used by: 
+• 
+school administrators and instructional coaches, 
+• 
+school committees and community advisory teams, and 
+• 
+teacher leaders and AI working groups. 
+HOW TO USE THIS DOCUMENT 
+This guidance supports district leaders in preparing for an AI-embedded future by: 
+• 
+promoting ethical and equitable AI use across diverse communities. 
+• 
+embedding AI literacy into curriculum and instruction. 
+• 
+ensuring policies are grounded in legal, ethical, and inclusive frameworks. 
+• 
+providing tools to monitor, adapt, and improve implementation as technologies evolve. 
+This is a living guidance document—not a checklist, not a mandate, and not a one-time read. It is designed to support 
+district teams in navigating a long-term change process. Teams may return to different sections at different times based on 
+priorities, challenges, or stage of implementation. 
+IF YOU’RE ASKING... 
+• 
+“Where do we start?” 
+Use the Mapping the Current Landscape Activity to get your team thinking about where you are and planning 
+initial steps. 
+• 
+“What’s safe and ethical?” 
+Start with the sections Principles for Ethical AI Use and Legal Foundations for AI Use. 
+• 
+“How do we help teachers?” 
+Dig into AI Literacy and classroom approaches in the sections AI Literacy: Teaching with AI, AI Literacy: Teaching 
+about AI, and Academic Integrity. 
+• 
+“What about budgeting, data, and hiring?” 
+Visit the section District Operations. 
+• 
+“How do we make a plan?” 
+Use the Implementation Framework for Schools and Districts. 
+
+UsIng tHIs docUment: oRgAnIzIng FoR ActIon 
+15 
+IF THIS DESCRIBES YOUR CURRENT CONTEXT… 
+• 
+Policies exist, but they’re not yet integrated into daily practice: District has adopted general policies on 
+digital learning or ethics, but these have not been explicitly adapted to AI or translated into concrete guidance for 
+classroom use, teacher practices, or operational processes. 
+- 
+Using this Document: Organizing for Action provides a method for self-assessment and step-by-step planning 
+to move from policies to concrete action. 
+- 
+Implementation Framework for Schools and Districts offers a roadmap for transitioning from policy adoption 
+to active, system-wide practice, with local implementation steps and action tables. 
+• 
+AI pilots or tools are being explored in isolated pockets without systemic planning: A few schools or teachers 
+are experimenting with AI tools, but the district lacks coordinated policies, cross-team collaboration, or a strategy 
+for evaluating and scaling promising practices. 
+- 
+Mapping the Current Landscape provides tools to self-assess and document the district’s current stage of AI 
+integration, identify gaps, and plan next steps for scaling efforts system-wide. 
+- 
+District Operations offers action steps for integrating AI into district-wide operational systems, including 
+budgeting, HR, and data use, ensuring coherent planning and oversight. 
+• 
+Professional development on AI is happening, but there’s no broader strategy: Staff are attending AI-focused 
+PD sessions, but there’s no district-level framework for integrating AI knowledge into pedagogy, student learning, 
+or leadership practices. 
+- 
+AI Literacy: Teaching with AI suggests professional learning opportunities that can support coherent, district-
+wide capacity building for AI integration, with an emphasis on embedding PD into broader instructional 
+improvement. 
+- 
+Implementation Framework for Schools and Districts highlights the need for cross-functional collaboration and 
+continuous improvement, with suggested steps for expanding professional development into a larger strategy. 
+ACTION-FOCUSED PLANNING TOOLS 
+Each section of this document begins with a brief 
+explanation of the salient issues under the heading Why 
+This Matters followed by Core District Commitments. Use 
+these sections to ground your team’s work and build a shared 
+understanding. Review the commitments, prioritize them and 
+ask if additional commitments apply in your context. 
+Local Implementation: Action Steps to Get Started are found in each section, aligned with the Core District 
+Commitments. An action-focused planning table is provided to begin your work in each section. These 3-column tables 
+identify Potential Action Steps, aligned with the Core District Commitments in the left column. Use the table to: 
+• 
+Self-assess: Use the table to consider and record Steps Already Taken in the center column. This provides an 
+opportunity for some self-assessment to ground your action planning. 
+• 
+Plan next steps: Use the column to the right of the Steps Already Taken to list additional steps to help sketch your 
+Plan to Move Forward. 
+• 
+Add additional action steps as you work through each table and begin to build a more comprehensive action plan. 
+
+UsIng tHIs docUment: oRgAnIzIng FoR ActIon 
+16 
+EXAMPLE: 
+FocUs AReA: Access dIVIde 
+Ensuring equitable access to devices, internet, and inclusive digital content 
+(Aligned with Core Commitments) 
+(District self-assessment) 
+(District priorities & timeline) 
+EXAMPLE: Audit device, internet, and 
+assistive tech access across all schools 
+1:1 device program launched in MS/ 
+HS; hotspots distributed during COVID 
+Expand device refresh to elementary 
+schools by Q3; Review AI tool 
+accessibility standards this summer 
+SUPPLEMENTAL RESOURCES 
+The Supplemental Resources included throughout this document are designed to support these conversations. They offer 
+example language, research-based insights, and models from organizations that are engaging in this work. Use them to 
+review guidance and policy examples, inform planning, facilitate team learning, and adapt strategies to fit local context. 
+Please Note: Reference in this document to any specific commercial products, processes, or services, or the use of any 
+trade, firm, or corporation name is for the information and convenience of the public and does not constitute endorsement 
+or recommendation by the Massachusetts Department of Elementary and Secondary Education (DESE). Our office is not 
+responsible for and does not in any way guarantee the accuracy of information in other sites accessible through the links 
+herein. DESE may supplement this list with other services and products that meet specific criteria. 
+Remember: Developing thoughtful AI guidance is not a one-time effort. It’s an iterative process shaped by collaboration, 
+feedback, and evolving understanding. This framework and its companion tools are meant to help your district move from 
+exploration to alignment to sustainable practice. 
+GETTING STARTED: WHERE ARE WE NOW? 
+Use this tool to reflect on where your district currently stands across the key areas of AI integration. Each row in the table 
+aligns with a major section of this guidance document. Use this tool to: 
+• 
+Build a shared understanding of your current state across core action areas. 
+• 
+Identify which areas feel most urgent or ready for deeper planning. 
+• 
+Spark momentum by identifying small but meaningful next steps. 
+• 
+Navigate the rest of the document based on where you want to begin. 
+
+UsIng tHIs docUment: oRgAnIzIng FoR ActIon 
+17 
+MAPPING THE CURRENT LANDSCAPE 
+Consider this activity to map the current landscape and begin to identify priority areas for deeper action planning. 
+Step 1: As a team, discuss each action area below and reflect your district’s current stage using this scale: 
+• 
+Exploring: We’re just starting to learn what AI is and how it’s showing up in education. There’s curiosity and 
+caution, but no formal conversations or policies yet. 
+• 
+Organizing: We’ve begun discussing AI’s impact. We may have a leadership team, initial concerns, or early pilots 
+but are not yet aligned on values or practices. 
+• 
+Piloting: We’re testing tools or approaches in pockets. Teachers or departments may be experimenting. Policies and 
+training are still emerging. 
+• 
+Scaling: We have active AI use in instruction or operations and are now aligning systems and policies. We’re 
+building capacity, tracking impact, and responding to feedback. 
+• 
+Sustaining and Adapting: AI is part of our systems. We have feedback loops, update cycles, and community 
+involvement. We’re revisiting practices regularly and staying agile. 
+Step 2: Make note of why you chose that stage—include examples, tensions, or relevant initiatives. 
+Step 3: Identify 1–2 possible “next steps”—these are not full plans but short-term actions (e.g., assign a lead, review 
+a policy, plan a PD session). 
+Step 4: Use your responses to determine which section of this document you’ll explore next in detail. 
+WHERE ARE WE NOW? RATINGS: (EXPLORING, ORGANIZING, PILOTING, SCALING, SUSTAINING, OR 
+ADAPTING) 
+ActIon AReA 
+wHeRe ARe we now? 
+wHY tHIs RAtIng? 
+neXt ImmedIAte stePs? 
+Implementation Framework 
+for Schools and Districts 
+Equity and AI: Addressing 
+Harmful Bias and Access 
+Legal Foundations for AI Use 
+AI Literacy: Teaching about AI 
+AI Literacy: Teaching with AI 
+Academic Integrity 
+District Operations 
+
+sectIon 
+Implementation Framework 
+for schools and districts 
+
+ImPlementAtIon FRAmewoRk FoR scHools And dIstRIcts 
+19 
+Implementation Framework for Schools and Districts 
+WHY THIS MATTERS 
+Integrating AI into education is not a single decision or one-time rollout—it’s an ongoing change process that requires 
+clear priorities, stakeholder trust, professional growth, and coordinated effort across schools, departments, and 
+communities. This is not about selecting the right tool—it’s about building the instructional vision, infrastructure, 
+relationships, and adaptive practices to integrate AI in ways that are ethical, equitable, and instructionally meaningful. 
+Developing effective guidance requires more than wordsmithing—it starts with building a deep understanding of AI and 
+its implications and engaging in structured processes that precede guidance and policy creation. 
+Successful implementation depends on the district’s ability to create enabling 
+conditions: setting shared goals, engaging diverse perspectives, aligning 
+guidance with classroom realities and an instructional vision, and creating 
+space for continuous learning. This framework provides a roadmap to 
+help districts move from intention to action, and from pilot to sustainable 
+practice. Use this implementation framework not as a checklist, but as a 
+tool for ongoing learning and reflection. Effective AI integration starts with 
+building a shared understanding of AI including its opportunities, risks, and 
+implications across instruction, equity, and policy. 
+AI integration also benefits from collaboration beyond schools. A successful implementation framework includes roles for 
+industry partners, policymakers, families, and students, alongside educators and district leaders. Each group contributes 
+unique perspectives and expertise, and encouraging partnerships and shared accountability strengthens local capacity and 
+ensures AI implementation aligns with community values and needs. 
+NOTE: In addition to the guidance in this document, districts preparing to establish approaches to implementation may also want 
+to go deeper and consult additional resources like the K-12 Gen AI Maturity Tool (CoSN) to: 
+• 
+Assess current readiness across leadership, infrastructure, and instruction 
+• 
+Identify strengths, gaps, and priority areas for growth 
+• 
+Clarify short- and long-term goals for AI integration 
+• 
+Guide conversations across teams and departments 
+CORE DISTRICT COMMITMENTS 
+• 
+Approach AI integration as a long-term, multi-phase change process. 
+• 
+Build cross-functional and inclusive leadership teams. 
+• 
+Ground guidance in shared understanding of AI and treat policy and practice as living documents. 
+• 
+Involve educators, families, teachers, non-instructional staff, and students in design, implementation, and 
+continuous improvement. 
+• 
+Coordinate across departments and roles prioritizing long-term equity and impact. 
+
+ImPlementAtIon FRAmewoRk FoR scHools And dIstRIcts 
+20 
+LOCAL IMPLEMENTATION: ACTION STEPS TO GET STARTED 
+FocUs AReA: cHAnge mAnAgement And PHAsed IntegRAtIon 
+Establishing a roadmap for AI adoption that supports gradual, sustainable growth. 
+PotentIAl ActIon stePs 
+stePs AlReAdY tAken 
+PlAn to moVe FoRwARd 
+Define clear phases of implementation (e.g., 
+exploration, piloting, scale-up) with goals at 
+each stage. 
+Create an internal timeline that supports 
+reflection, feedback, and mid-course 
+corrections. 
+Document lessons learned from early pilots 
+to inform next-stage planning. 
+Embed AI efforts into broader strategic 
+planning processes, including operational 
+goals, technology vision and expectations 
+and instructional improvement cycles. 
+FocUs AReA: cRoss-FUnctIonAl leAdeRsHIP And collABoRAtIon 
+Creating leadership structures that support coherence and shared responsibility. 
+PotentIAl ActIon stePs 
+stePs AlReAdY tAken 
+PlAn to moVe FoRwARd 
+Form a cross-departmental implementation 
+team (e.g., instruction, technology, special 
+education, data and assessment, finance, 
+human resources, etc.). 
+Designate point people in each department 
+to lead and communicate about AI-related 
+work. 
+Establish regular meeting times to review 
+alignment and surface emerging needs 
+(this could be during already established 
+leadership or team meetings). 
+Include building leaders and teachers in 
+decision-making and rollout planning. 
+Establish partnerships with industry partners, 
+policymakers, organizations, families, 
+and students to co-create AI guidance and 
+support shared accountability. 
+
+ImPlementAtIon FRAmewoRk FoR scHools And dIstRIcts 
+21 
+LOCAL IMPLEMENTATION: ACTION STEPS TO GET STARTED (CONT’D) 
+FocUs AReA: ResPonsIVe PolIcY And PRActIce 
+Ensuring that implementation remains flexible, current, and grounded in everyday classroom realities. 
+PotentIAl ActIon stePs 
+stePs AlReAdY tAken 
+PlAn to moVe FoRwARd 
+Review and revise policies on a set 
+schedule, incorporating teacher, 
+student, and community feedback. 
+Ensure policy updates are accompanied 
+by implementation tools (e.g., lesson 
+examples, rubrics, planning guides). 
+Develop teacher-facing implementation 
+guidance that connects policy to daily 
+instruction. 
+Create mechanisms for schools to pilot, 
+document, and share local adaptations 
+of district guidance. 
+FocUs AReA: contInUoUs monItoRIng And FeedBAck 
+Embedding structures that support reflection, iteration, and long-term improvement. 
+PotentIAl ActIon stePs 
+stePs AlReAdY tAken 
+PlAn to moVe FoRwARd 
+Identify clear indicators of progress 
+aligned to each core commitment (e.g., 
+equity, literacy, access). 
+Use student, teacher, and leader 
+feedback to refine strategies, resources, 
+and tools over time. 
+Develop a plan for transparent public 
+reporting on AI integration, risks, and 
+successes. 
+Facilitate periodic learning cycles (e.g., 
+school-year checkpoints) to adapt plans 
+based on data. 
+
+ImPlementAtIon FRAmewoRk FoR scHools And dIstRIcts 
+22 
+KEY QUESTIONS FOR DISTRICT TEAMS TO DISCUSS 
+Use these prompts to reflect on your district’s readiness and approach to AI implementation. These questions are designed 
+to spark honest dialogue, identify gaps, and inform shared priorities. 
+• 
+Discuss how your district is approaching AI integration as a long-term change process. What phases or stages 
+are planned—and how are they communicated? 
+• 
+Describe how different departments and leaders are collaborating on AI-related decisions. Where is 
+coordination strong, and where is it still developing? 
+• 
+Explain how your district balances policy development with practical classroom implementation. How are 
+teachers and school leaders involved in shaping and applying district guidance? 
+• 
+Describe how your district monitors the equity impact of AI implementation. What data or evidence do you 
+review—and who participates in interpreting it? 
+• 
+Explain how your AI implementation efforts are connected to broader district goals. How is this work 
+embedded in strategic planning, instructional priorities, or innovation pathways? 
+GOING DEEPER: ADDITIONAL QUESTIONS FOR REFLECTION 
+• 
+Discuss how your district prepares for the unknowns. What systems are in place to remain responsive to rapid 
+changes in AI tools, capabilities, and risks? 
+• 
+Discuss how feedback is gathered and used to adapt your AI strategy over time. What mechanisms are in place 
+for collecting insights from students, staff, and community members? 
+SUPPLEMENTAL RESOURCES 
+Framework for Implementing Artificial Intelligence (AI) in K-12 Education (ILO Group): A practical 
+guide outlining district-wide and department-specific considerations for AI integration, including risk profiles, 
+implementation examples, and strategies for ethical, scalable adoption. 
+Report of the NEA Task Force on Artificial Intelligence in Education: This report outlines five guiding principles 
+for the ethical, equitable, and effective use of AI in education. Drawing on educator insights and research, it addresses 
+AI’s impact on teaching, learning, disability access, data privacy, and educator agency. 
+Commonsense Guardrails for Using Advanced Technology in Schools (AFT, 2025): This guide outlines nine core 
+values to guide ethical and effective technology use in schools, including safety, educator autonomy, democracy, and 
+sustainability. It includes actionable strategies, classroom examples, and collective bargaining recommendations to 
+help educators, unions, and districts implement AI and other technologies responsibly. 
+North Carolina Generative AI Implementation Recommendations and Considerations for PK-13 Public 
+Schools (NCDPI, 1/16/2024): The NCDPI AI Implementation Roadmap (p. 9-10) provides a phased approach, 
+starting with foundational readiness through team creation, tool vetting, and staff training. It emphasizes inclusive 
+planning, community engagement, continuous learning, and policy updates to ensure responsible and evolving 
+AI integration. This adaptable framework offers a resource for effectively navigating the implementation of AI in 
+educational settings. 
+
+sectIon 
+equity and AI: Addressing 
+Harmful Bias and Access 
+
+eqUItY And AI: AddRessIng HARmFUl BIAs And Access 
+24 
+Equity and AI: Addressing Harmful Bias and Access 
+WHY THIS MATTERS 
+AI holds the potential to advance educational equity—or to amplify existing disparities. Without intentional design and 
+thoughtful implementation, AI systems can reproduce the very patterns of exclusion, underrepresentation, and limited 
+access that public education seeks to dismantle. 
+Two critical equity challenges must be at the center of AI integration: 
+• 
+Structural bias in AI systems, where datasets and algorithms reflect and reinforce social inequities. 
+• 
+Access and inclusion, where digital divides affect who can meaningfully benefit from AI-powered tools. 
+These risks are not hypothetical. Predictive analytics may unintentionally flag students for intervention based on biased 
+data. Automated grading tools may penalize linguistic differences. Hiring platforms might down-rank candidates whose 
+experiences or even names differ from dominant norms. 
+At the same time, students across the Commonwealth face real disparities in access to high-speed internet, up-to-date 
+devices, and inclusive learning environments. These divides—of access, use, and design—are highlighted in the 2024 
+U.S. National Educational Technology Plan and remain central to any effort to ensure AI supports all learners, not just 
+some. 
+Ensuring equity in AI use is not simply a technical matter—it is a matter of justice. District leaders have the opportunity 
+to center inclusion, challenge harmful assumptions, and use AI as a tool for educational opportunity when paired with 
+oversight, community voice, and careful design. 
+The 2024 United States National Educational Technology Plan2 highlights three key divides: 
+• 
+Access Divide: Unequal availability of devices, internet, and digital content. 
+• 
+Use Divide: Differences in how students and educators use AI for learning, creativity, and problem-solving. 
+• 
+Design Divide: Gaps in teacher training on designing meaningful AI-based learning experiences. 
+This guidance document recommends attention to all 3 digital divides. Access and use divides are addressed through 
+actions recommended in this section. Addressing design divides depends on approaches to AI literacy and is included here 
+as well as in the sections teaching about AI, teaching with AI, and teaching academic integrity. 
+CORE DISTRICT COMMITMENTS 
+• 
+Ensure equitable access 
+• 
+Support inclusive design 
+• 
+Center community voice 
+• 
+Build equity-centered literacy 
+• 
+Align with civil rights and accessibility laws 
+• 
+Track and respond to equity data 
+2 
+ Us department of education. (2024). A call to action for closing the digital Access, design, and use divides: 2024 national educational 
+technology Plan. office of educational technology. Retrieved march 12, 2025, from https://portal.ct.gov/das/-/media/das/ctedtech/ 
+publications/2025/2025-used-oet-archive/netp24.pdf 
+
+eqUItY And AI: AddRessIng HARmFUl BIAs And Access 
+25 
+LOCAL IMPLEMENTATION: ACTION STEPS TO GET STARTED 
+FocUs AReA: Access dIVIde 
+Ensuring equitable access to devices, internet, and inclusive digital content. 
+Audit device, internet, and ssistive 
+technology access across all schools. 
+Align tools with civil rights and 
+accessibility standards (IEP, 504, 
+multilingual learner needs). 
+Prioritize infrastructure in areas where 
+students face barriers to equitable 
+digital access, including consistent 
+internet connectivity and access to 
+appropriate devices. 
+Use disaggregated data to identify and 
+close access gaps. 
+FocUs AReA: Use dIVIde 
+Ensuring inclusive and meaningful student and educator use of AI tools. 
+Offer professional learning on 
+equitable, safe, and ethical AI use. 
+Use AI tools to support Universal 
+Design for Learning principles. 
+Analyze patterns in AI use across 
+student groups. 
+Use student and teacher feedback to 
+shape classroom AI integration. 
+
+eqUItY And AI: AddRessIng HARmFUl BIAs And Access 
+26 
+FocUs AReA: desIgn dIVIde 
+Ensuring inclusive design of tools and curriculum, with attention to bias and community voice. 
+Engage in harmful bias audits of AI 
+tools. 
+Apply EdTech quality indicators 
+(safe, evidence-based, inclusive, 
+usable, interoperable). 
+Train educators to detect and challenge 
+algorithmic bias. 
+Host student and family focus groups 
+on AI opportunities and risks. 
+Publicly share how community input 
+shapes tool selection. 
+KEY QUESTIONS FOR DISTRICT TEAMS TO DISCUSS 
+Use these prompts to reflect on your district’s readiness and approach to equity and AI. These questions are designed to 
+spark honest dialogue, identify gaps, and inform shared priorities. 
+• 
+Describe how equity goals are embedded in your district’s AI implementation plans. What indicators are 
+tracked over time to measure progress? 
+• 
+Describe how community input—including students and families—has informed AI guidance, tool selection, 
+or implementation decisions. How is transparency and community engagement built into your process? 
+• 
+Explain how your AI procurement and evaluation processes incorporate documented bias reviews and 
+accessibility checks. What protocols or rubrics guide these evaluations? 
+GOING DEEPER: ADDITIONAL QUESTIONS FOR REFLECTION 
+• 
+Discuss how your district disaggregates and regularly reviews data to monitor and address disparities in 
+AI-supported learning. What trends have you observed in access, usage, or outcomes for historically underserved 
+student groups? 
+• 
+Describe the professional development your educators and staff receive related to bias awareness, 
+accessibility, and inclusive AI practices. How are related competencies embedded across roles? 
+• 
+Discuss how selected AI tools support students with IEPs, multilingual learners, and those with 504 
+accommodations. How is compatibility verified and monitored? 
+• 
+Explain how students are taught to identify and critique bias in AI-generated content. What instructional 
+strategies or resources are used? 
+• 
+Discuss how infrastructure investments address gaps in device access, internet connectivity, or assistive 
+technologies. What barriers remain, and how are they being addressed? 
+
+eqUItY And AI: AddRessIng HARmFUl BIAs And Access 
+27 
+SUPPLEMENTAL RESOURCES 
+Digital Promise K-12 Digital Equity Framework: The framework advances inclusive innovation, sustainability, and 
+continuous improvement built on leadership, coherent systems, consistent access, digital competency, and powerful 
+learning propelled by technology. 
+Module 3: Civil Rights, Accessibility, and Digital Equity (pp. 23-39): A primer and discussion guide highlighting 
+access for individuals with disabilities, digital equity, accessibility and assistive technology, Universal Design for 
+Learning (UDL), harmful bias and algorithmic discrimination. 
+Addressing the Digital Divide: 5 Goals Every District Must Reach (webinar/podcast): Goals include: 1) reliable 
+access for all learners, 2) current and compatible devices for all students, 3) digital skills that match career readiness, 
+4) keeping student information secure, and 5) ensuring digital learning is accessible. 
+Generative Artificial Intelligence (AI) in K-12 Classrooms (Oregon Department of Education): Oregon 
+provides detailed, actionable resources that can directly support equity efforts. It offers specific strategies (Table 
+1) for addressing bias, inaccuracy, plagiarism, copyright and licensing issues, and access equity, offering training 
+modules for educators, family resources from Common Sense Media, digital literacy tools like Stanford’s Civic 
+Online Reasoning, and guidance from IB and AP about AI integrity. 
+Washington’s Human-Centered AI Guidance for K–12 Public Schools: Ethical Considerations for AI: A 
+Framework for Responsible Use (OPSI, July 1, 2024): Framework for responsible and ethical use of AI in 
+education, emphasizing human oversight and reflection. Its “Human-AI-Human” model encourages AI use to start 
+with human inquiry and end with human judgment, ensuring that technology supports rather than replaces human 
+insight. The document also provides actionable guidelines for education leaders, IT professionals, teachers, students, 
+and families, emphasizing equitable access, data privacy, bias detection, and continuous community engagement. 
+
+sectIon 
+legal Foundations for AI Use 
+
+legAl FoUndAtIons FoR AI Use 
+29 
+Legal Foundations for AI Use 
+WHY THIS MATTERS 
+As AI is further embedded into K–12 education, schools and districts must ensure that its use complies with legal 
+obligations that protect students’ rights. These include requirements around privacy, accessibility, data governance, and 
+public accountability. Legal compliance is not just a technical responsibility—it is foundational to maintaining trust and 
+student safety. 
+AI use in education brings new layers of complexity to long-standing legal frameworks. Some tools may collect or 
+process sensitive data, produce content that qualifies as educational records, or interfere with accessibility if not properly 
+designed. As technology evolves, so too must district-level policies and procedures that safeguard legal compliance. 
+This section highlights core legal areas district leaders need to monitor and provides action steps to align AI 
+implementation with Massachusetts and federal requirements. 
+LEGAL AREAS TO MONITOR 
+• 
+Student Privacy 
+- 
+FERPA (Family Educational Rights and Privacy Act) – Protects access and disclosure of student education 
+records. 
+- 
+COPPA (Children’s Online Privacy Protection Act) – Regulates online services used by children under 13. 
+- 
+PPRA (Protection of Pupil Rights Amendment) – Governs surveys and data collection involving sensitive 
+topics. 
+- 
+Massachusetts Student Records Regulations (603 CMR 23.00) - “[I]nsure parents’ and students’ rights of 
+confidentiality, inspection, amendment, and destruction of student records and to assist local school systems in 
+adhering to the law.”3 
+• 
+Accessibility and Disability Rights: IDEA, Section 504, ADA – Ensure digital tools and instructional environments 
+are accessible to all students, including those with disabilities and those receiving accommodations. 
+• 
+Civil Rights Act (Title VI), Title IX, and EEO law (in hiring and promotion) - Review digital tools to ensure that AI 
+use in educational programs, services, and employment practices are free from discrimination based on race, color, 
+national origin (Title VI), sex (Title IX), and other protected characteristics. 
+• 
+Data Governance and Security: Align AI-related data collection, storage, sharing, and deletion with local and state 
+data governance policies, including those that define educational records and consent procedures, including CIPA – 
+Internet safety and filtering (required for E-rate funding). 
+• 
+Public Records: AI-generated content or decisions may be subject to public records requests under Massachusetts 
+law. 
+• 
+Procurement: Districts must ensure vendor contracts address AI capabilities, data practices, and compliance with 
+privacy and accessibility laws. 
+• 
+Copyright: Districts should monitor any updates to copyright laws at https://www.copyright.gov/ai/ to ensure 
+compliance with federal and state law. 
+• 
+Misinformation and Deepfakes 
+- 
+Massachusetts Bill H.4744: An Act to Prevent Abuse and Exploitation 
+3 
+massachusetts department of elementary and secondary education. (n.d.). 603 cmR 23.00: student Records - education laws and 
+regulations. https://www.doe.mass.edu/lawsregs/603cmr23.html?section=01 
+
+legAl FoUndAtIons FoR AI Use 
+30 
+CORE DISTRICT COMMITMENTS 
+• 
+Ensure compliance with federal and state laws 
+• 
+Conduct ongoing legal and data audits 
+• 
+Integrate AI guidance into existing policies 
+• 
+Empower staff with knowledge of federal and state laws 
+• 
+Ensure accessibility for all students 
+• 
+Establish oversight and accountability structures 
+• 
+Provide transparency and public accountability 
+LOCAL IMPLEMENTATION: ACTION STEPS TO GET STARTED 
+FocUs AReA: comPlIAnce wItH FedeRAl And stAte lAws 
+Clarifying how existing legal frameworks apply to AI tools and ensuring that all uses of AI align with federal and state 
+protections. 
+Assess how FERPA, COPPA, PPRA, 
+IDEA, Section 504, ADA, Title VI, 
+Title IX, EEO, and CIPA apply to AI 
+tools in use and/or being considered. 
+Utilize DESE Student Data Privacy 
+training resources to strengthen staff 
+knowledge and understanding. 
+Review Massachusetts laws as they 
+apply to AI-generated content. 
+Convene a cross-functional compliance 
+review team. 
+FocUs AReA: ongoIng legAl And dAtA AUdIts 
+Establishing regular review processes to assess legal compliance, identify risks, and ensure documentation of how AI systems 
+handle sensitive data. 
+Audit existing AI-related tools, 
+including existing digital tools in which 
+AI has been embedded, and vendor 
+agreements for privacy, accessibility, 
+and anti-discrimination compliance. 
+Determine whether any AI-generated 
+content qualifies as educational records 
+or public records. 
+
+legAl FoUndAtIons FoR AI Use 
+31
+FocUs AReA: IntegRAtIon oF AI gUIdAnce Into eXIstIng PolIcIes 
+Embedding AI-related guidance into existing policies and documents so that expectations for use are clear, current, and 
+adaptable. 
+Update policies that may be impacted 
+by the use of AI such as responsible/ 
+acceptable use, cybersecurity, data 
+privacy, harassment and bullying, etc. 
+Update guidance documents such as 
+handbooks, syllabi, codes of conduct, 
+etc. 
+Define age-appropriate, role-specific 
+expectations for AI use, considering 
+appropriate DLCS skills in the process. 
+Build flexibility into language to 
+address evolving tools and capabilities. 
+FocUs AReA: IncReAsed UndeRstAndIng oF FedeRAl And stAte lAws 
+Providing educators and staff with accessible, role-specific information to navigate the legal responsibilities associated with AI 
+use. 
+Deliver training on legal risks and 
+responsibilities tied to AI use. 
+Create and share short, accessible 
+summaries of key laws and their 
+implications. 
+Provide a feedback or flagging 
+mechanism for staff concerns. 
+
+legAl FoUndAtIons FoR AI Use 
+32 
+FocUs AReA: AccessIBIlItY FoR All stUdents 
+Ensuring that all AI tools and platforms meet accessibility requirements and serve the needs of students with disabilities and 
+multilingual learners. 
+Require all AI tools to meet IDEA, 
+ADA, and 504 accessibility standards. 
+Involve special education and 
+multilingual learner support teams in 
+procurement and evaluation. 
+Assess AI tools and platforms for 
+compatibility with assistive technology 
+before deployment. 
+FocUs AReA: oVeRsIgHt And AccoUntABIlItY stRUctURes 
+Creating internal structures and designated roles to monitor legal compliance, review practices, and ensure cross-functional 
+accountability. 
+Designate an AI legal compliance lead 
+or cross-departmental working group. 
+Establish routine policy and contract 
+review timelines. 
+Participate in state or regional AI-legal 
+learning networks. 
+FocUs AReA: tRAnsPARencY And PUBlIc AccoUntABIlItY 
+Building systems to document, explain, and communicate AI use in ways that promote public trust and fulfill legal 
+responsibilities. 
+Determine how AI-generated content or 
+decisions are documented and stored. 
+Communicate how AI tools are 
+selected, governed, and evaluated. 
+Ensure vendor contracts clearly define 
+AI capabilities, data use, storage, 
+retention and destruction, and public 
+accountability terms. 
+
+legAl FoUndAtIons FoR AI Use 
+33 
+KEY QUESTIONS FOR DISTRICT TEAMS TO DISCUSS 
+Consider the prompts below to guide your team’s discussion of legal responsibilities, and to identify specific practices that 
+align with legal protections related to AI use in education. 
+• 
+Discuss how your district identifies and applies the laws that govern AI use, including FERPA, COPPA, 
+PPRA, IDEA, Section 504, ADA, CIPA, and relevant Massachusetts laws. How are these laws interpreted in 
+the context of AI tools, and who is responsible for ensuring compliance? Identify a potential source of local legal 
+counsel for issues that may fall outside the knowledge base of the AI legal compliance lead or cross-departmental 
+working group. 
+• 
+Describe how your district audits AI tools, data systems, and third-party platforms for privacy, accessibility, 
+and data-sharing practices. What processes or teams are in place to lead these reviews? 
+• 
+Describe how your vendor contracts and procurement processes address AI-specific risks and 
+responsibilities. Consult the district’s lawyer. What other legal issues should the district consider? Are there 
+any factors that are unique to your district that raise additional concerns? What legal expectations—such as age 
+limitations, data usage, transparency, or bias audits—are written into agreements? 
+GOING DEEPER: ADDITIONAL QUESTIONS FOR REFLECTION 
+• 
+Explain how your educators and school leaders are trained on legal responsibilities related to AI use. What 
+topics are included in this training, and how is it made relevant for different roles? How often are they trained on 
+these responsibilities? How are new staff made aware of these responsibilities? 
+• 
+Discuss how teachers are supported to model legally responsible AI use in classrooms. What expectations exist 
+for disclosing tool use and limitations, protecting student data, and ensuring equitable access? 
+• 
+Explain how your district ensures that AI tools support students with disabilities and multilingual learners. 
+How is compliance with accessibility laws and accommodation requirements verified and documented? 
+• 
+Describe who in your district monitors legal and policy developments related to AI. How is this information 
+tracked and shared across departments? 
+• 
+Explain how your district ensures that policies are regularly updated to reflect changes in AI capabilities and 
+legal frameworks. What mechanisms are in place for review and revision? 
+• 
+Discuss how legal and compliance responsibilities related to AI are distributed across departments. How do 
+leaders in legal, technology, curriculum, and operations collaborate to ensure shared accountability? 
+Please be advised that this guidance document does not constitute legal advice. The Department of Elementary and 
+Secondary Education can not provide legal counsel to local education agencies. 
+SUPPLEMENTAL RESOURCES 
+K-12 Gen AI Maturity Tool (CoSN): Guidance for the full range of necessary work in operational readiness, data 
+readiness, technical readiness, security readiness, and legal/risk readiness (rubrics 3-6). The tool describes this work 
+at the emerging, developing, and mature levels and offers a recommended policies list. 
+Module 2: Privacy and Data Security (pp. 12-16): Guidance for implementation aligned with US federal laws 
+addressing privacy and data security, including COPPA, FERPA, IDEA, CIPA, and PPRA. 
+TEC Student Data Privacy Alliance Training Materials: The Education Collaborative provides schools and 
+districts with support to negotiate privacy terms with software vendors and training materials. 
+Alabama AI Policy Template for Local Education Agencies (ASDE, June 2024): This resource outlines policies 
+for AI governance, data privacy, procurement, risk management, and implementation, all while centering human 
+oversight and educational equity. The template also emphasizes competency development for educators, ensuring 
+they are equipped to navigate AI’s technical, ethical, and pedagogical dimensions. 
+
+sectIon 
+AI literacy: 
+teaching about AI 
+
+AI lIteRAcY: teAcHIng ABoUt AI 
+35 
+AI Literacy: Teaching about AI 
+WHY THIS MATTERS 
+AI is becoming a defining feature of our digital landscape. It is already shaping how we communicate, access information, 
+work, and learn. As AI tools and systems increasingly influence education, schools will need to do more than just 
+introduce technology. AI literacy is an important literacy across the entire learning community. Students need to be 
+empowered not just as users, but as informed, critical thinkers who understand how AI works, how it can mislead, and 
+how to assess its impacts. Educators—including teachers, instructional leaders, and non-teaching staff—need foundational 
+knowledge and practical strategies to use AI responsibly and equitably in instruction and operations. 
+Additionally, the development of AI literacy is connected to the broader elements of digital literacy; the core components 
+of digital literacy provide the starting point for embedding AI literacy into curriculum and instruction. As captured in 
+the DESE Digital Literacy and Computer Science Massachusetts Curriculum Framework, digital literacy is essential to 
+prepare students for personal and civic efficacy as well as the innovative and creative careers of the future. The abilities to 
+effectively use and create technology, including AI, to solve complex problems are essential literacy skills. 
+TeachAI, a coalition of education leaders and organizations brought together to assist governments and education 
+authorities in teaching with and about AI, explains: 
+AI Literacy represents the technical knowledge, durable skills, and future-ready attitudes required to 
+thrive in a world influenced by AI. It enables learners to engage, create with, manage, and design AI, while 
+critically evaluating its benefits, risks, and ethical implications.4 
+AI literacy involves more than understanding how AI systems work; it also requires developing critical thinking skills that 
+enable learners to identify misinformation, recognize algorithmic bias, analyze information sources, and maintain a sense 
+of ethical self-direction online. Integrating digital literacy and civic education frameworks provides actionable strategies 
+for these skills, helping students become discerning digital citizens. By examining the ways AI can influence narratives 
+and shape online experiences, educators can support learners in navigating information landscapes responsibly. 
+AI literacy also includes an understanding of personal and environmental impacts of technology use. Students can explore 
+how their digital actions contribute to their virtual footprint, including data permanence, privacy, and ethical online 
+behavior. Additionally, environmentally conscious considerations, such as evaluating energy use, e-waste, and sustainable 
+digital tools, also play a role. Integrating these perspectives into learning prepares students to engage thoughtfully with AI 
+and digital environments. 
+For system leaders and local administrators, AI literacy means understanding how to evaluate tools, shape policies, and 
+lead professional learning grounded in ethical and effective use. Families and caregivers benefit from clear communication 
+and shared guidance on how AI is used in learning, along with opportunities to engage in conversations about its benefits 
+and risks. Community partners, including business, higher education, and civic organizations, play a role in extending 
+learning beyond school and connecting students to real-world applications of AI. Across all stakeholder groups, the level 
+and kind of AI literacy needed may differ, but all stakeholders play a role in building an education system that is informed, 
+transparent, inclusive, and future-ready. 
+4 
+oecd (2025). empowering learners for the age of AI: An AI literacy framework for primary and secondary education (Review draft). oecd. 
+Paris. https://ailiteracyframework.org 
+
+AI lIteRAcY: teAcHIng ABoUt AI 
+36 
+CORE DISTRICT COMMITMENTS 
+• 
+Define AI literacy goals for all stakeholders 
+• 
+Integrate AI literacy into curriculum through digital literacy 
+• 
+Provide professional learning for educators and staff 
+• 
+Engage students as critical thinkers and co-designers 
+• 
+Involve families and community in AI awareness 
+• 
+Promote ethical reflection and informed use across roles 
+LOCAL IMPLEMENTATION: ACTION STEPS TO GET STARTED 
+FocUs AReA: deFIne AI lIteRAcY goAls 
+Establishing a shared understanding of AI literacy for students, educators, leaders, families, and community partners. 
+Identify AI literacy competencies for 
+students, educators, support staff, 
+families, and leaders. 
+Align student outcomes with both 
+Digital Literacy and Computer Science 
+(DLCS) standards as detailed in the 
+Massachusetts DLCS frameworks 
+ensuring a deeper understanding of the 
+foundations of AI. 
+Define role-specific expectations for 
+school leaders, instructional staff, and 
+community partners. 
+Create shared language for staff and 
+students to describe responsible AI use 
+and risks based on understanding how 
+AI is built. 
+
+AI lIteRAcY: teAcHIng ABoUt AI 
+37
+FocUs AReA: cURRIcUlUm And InstRUctIonAl IntegRAtIon 
+Embedding AI literacy into curriculum planning, digital literacy, and classroom practice. 
+Agree on a guiding framework to 
+organize district-wide AI literacy. 
+Integrate AI topics such as bias, ethics, 
+misinformation, data privacy, algorithm 
+use, and environmental impacts into 
+instructional planning. 
+Collaborate with curriculum teams to 
+embed AI literacy into units across 
+grade levels and content areas. 
+Ensure instructional materials and 
+activities reflect cultural responsiveness 
+and accessibility. 
+FocUs AReA: PRoFessIonAl leARnIng FoR edUcAtoRs And stAFF 
+Building staff confidence and competence to teach, model, and support AI literacy. 
+Offer differentiated professional 
+learning for teachers, administrators, 
+and non-instructional staff. 
+Provide coaching, peer collaboration, 
+and shared planning time focused on AI 
+literacy practices. 
+Create quick-reference resources 
+tailored to various staff roles and the 
+ways in which they may interact with 
+AI. 
+Support instructional leaders in 
+evaluating AI tools and guiding 
+responsible classroom use. 
+
+AI lIteRAcY: teAcHIng ABoUt AI 
+38
+FocUs AReA: stUdent engAgement And co-desIgn 
+Positioning students as active learners, critical users, and co-creators in AI literacy efforts. 
+Engage students in scenario-based 
+learning that includes critical 
+evaluation of AI tools. 
+Invite students to co-create classroom 
+norms for AI use and academic 
+integrity. 
+Encourage student reflection on 
+authorship, fairness, and bias in AI-
+generated content. 
+Create space for students to design and 
+lead projects exploring ethical AI use. 
+Create opportunities for students to 
+design and implement coding projects 
+that integrate AI services. 
+FocUs AReA: FAmIlY And commUnItY engAgement 
+Making AI literacy visible, inclusive, and connected to authentic learning experiences through partnerships. 
+Host AI-focused workshops and 
+listening sessions with multilingual 
+supports. 
+Share accessible, plain-language 
+communications that explain AI’s role 
+in instruction. 
+Partner with local civic, business, 
+and higher education organizations 
+to connect AI learning to real-world 
+pathways. 
+Build district-community dialogue 
+around student AI literacy as part of 
+future readiness. 
+
+AI lIteRAcY: teAcHIng ABoUt AI 
+39 
+KEY QUESTIONS FOR DISTRICT TEAMS TO DISCUSS 
+Use these discussion prompts to explore how your district is building AI literacy across roles and settings while 
+integrating it into broader digital literacy integration. Focus on developing a shared understanding of what it means to 
+teach about AI—centering equity, ethics, and critical thinking. These questions support alignment across initiatives and 
+help ensure that all students gain the skills to engage with AI thoughtfully and responsibly. 
+• 
+Define how AI literacy fits within your digital literacy integration plan. How are students, educators, leaders, 
+families, and community partners included in shaping this shared understanding? 
+• 
+Discuss whether your district is using a consistent definition and framework to guide AI literacy. Are concepts 
+like understanding, evaluating, and using AI applied across teaching and planning? 
+• 
+Describe how AI literacy is embedded into curriculum planning. How are concepts such as bias, ethical use, 
+and data privacy integrated into core content areas—not just technology classes? 
+GOING DEEPER: ADDITIONAL QUESTIONS FOR REFLECTION 
+• 
+Identify the different AI literacy competencies needed for various roles in your district. How are expectations 
+differentiated for students, classroom teachers, administrators, and support staff? 
+• 
+Explain how AI literacy connects to your district’s existing strategic planning goals and strategies. What 
+opportunities exist to align this work across initiatives? 
+• 
+Explain the systems in place to support educators learning about AI. What professional learning, coaching, or 
+collaborative planning opportunities exist to build teacher capacity? 
+• 
+Discuss how non-instructional staff are supported in understanding AI’s relevance to their roles. What 
+resources or entry points are provided for staff who support students in other capacities? 
+• 
+Describe how students are actively involved in shaping AI literacy in classrooms. In what ways are students 
+contributing to the design of projects, discussions, or classroom norms around AI? 
+• 
+Explain how families and community members are invited to engage in AI literacy efforts. What 
+communication strategies or events help build shared understanding and trust? 
+• 
+Identify the partnerships that could extend AI literacy into real-world settings. How can local organizations, 
+higher education partners, or civic groups help connect classroom learning to broader applications? 
+• 
+Describe how your district ensures equitable access to AI literacy learning. How are students from diverse 
+backgrounds supported in exploring, critiquing, and creating with AI? 
+• 
+Discuss how your district addresses opportunity gaps in AI literacy. What strategies are in place to ensure 
+multilingual learners, students with disabilities, and underserved groups are meaningfully included? 
+
+AI lIteRAcY: teAcHIng ABoUt AI 
+40 
+SUPPLEMENTAL RESOURCE 
+Empowering Learners for the Age of AI: An AI Literacy Framework for Primary and Secondary Education 
+(TeachAI, 2025): Provides a comprehensive, interdisciplinary guide for developing AI literacy in primary and 
+secondary education, aligning with international standards like the EU AI Act and the OECD’s digital competence 
+goals. It outlines essential knowledge, skills, and attitudes learners need to engage with, create, manage, and design 
+AI systems responsibly. Districts can use this framework as a foundational resource to integrate AI literacy into 
+curricula, professional development, and policy, fostering a human-centered, ethical approach to AI in education. 
+AI Readiness Framework: What Students, Educators, and District Leaders Need to Know (aiEDU, 2024): 
+This three-part framework outlines AI literacy and readiness competencies for students and educators, and includes a 
+district-level rubric for systems integration. 
+North Carolina Generative AI Implementation Recommendations and Considerations for PK-13 Public 
+Schools (NCDPI, 2024): The document offers practical, age-specific recommendations for teaching AI literacy, 
+including concrete ideas like discussing AI is not real, media literacy, and analyzing images for AI signs. It also 
+highlights crucial topics for training such as understanding model workings, bias, hallucinations, and protecting 
+privacy. 
+Learning with AI, Learning about AI (California Department of Education): Emphasizes the need to demystify 
+the technology and understand how it produces output, including potential inaccuracies and biases. It explicitly 
+recommends integrating the AI4K12 5 Big Ideas (Perception, Representation, Reasoning, Learning, Societal Impact) 
+into the curriculum as a framework for teaching AI concepts based on developmental levels. The document links 
+learning about AI to existing computer science standards, covering areas like computing systems, data analysis, 
+algorithms, programming, and the impacts of computing. 
+Mississippi Artificial Intelligence: Guidance for K-12 Classrooms (Mississippi Department of Education): 
+Offers a model for integrating AI literacy within a broader digital learning framework. It organizes AI use through the 
+lens of five core digital learning components: digital citizenship, standards-aligned content & tools, active learning & 
+engagement, formative assessment & feedback, and accessibility. This approach embeds AI literacy into technology 
+integration rather than treating it as a standalone initiative. This structure can help districts frame AI as one element 
+of comprehensive digital literacy, encouraging alignment with existing instructional goals and providing actionable 
+strategies for cross-curricular technology skill-building. 
+
+sectIon 
+AI literacy: 
+teaching with AI 
+
+AI lIteRAcY: teAcHIng wItH AI 
+42 
+AI Literacy: Teaching with AI 
+WHY THIS MATTERS 
+AI is not just changing what students need to learn—it’s changing how they can learn. Teaching with AI is about 
+thoughtfully integrating AI tools into classroom instruction to support personalization, accessibility, and deeper 
+engagement. But this integration is not automatic. It requires intentional shifts in pedagogy, assessment, and teacher 
+practice. 
+As educators explore how to co-design with AI, provide feedback through it, or guide students in its ethical use, they must 
+be supported by systems-level planning, clear expectations, and professional development. School and district leaders play 
+a vital role in creating the conditions for effective and equitable AI use: aligning AI use with standards, ensuring access, 
+supporting teacher learning, and promoting student agency and reflection. 
+Teaching with AI is not about replacing educators—it’s about empowering them to facilitate rich, human-centered learning 
+experiences in AI-enhanced environments. When districts lead this work intentionally, they can help all learners—across 
+all backgrounds—access the benefits of this transformative shift. 
+CORE DISTRICT COMMITMENTS 
+• 
+Align AI integration with curriculum and standards 
+• 
+Promote ethical and critical use of AI 
+• 
+Support universal design for learning principles 
+• 
+Create equitable opportunities for student AI use 
+• 
+Redesign assessment practices for an AI-rich environment 
+• 
+Invest in ongoing professional learning and collaboration 
+
+AI lIteRAcY: teAcHIng wItH AI 
+43 
+LOCAL IMPLEMENTATION: ACTION STEPS TO GET STARTED 
+FocUs AReA: cURRIcUlUm AlIgnment And Access 
+Aligning AI use with academic standards and ensuring equitable access to meaningful tools. 
+Align classroom AI use with core 
+content curriculum frameworks and 
+Digital Literacy and Computer Science 
+standards. 
+Identify subject areas where AI 
+enhances inquiry, creativity, and/or 
+analysis. 
+Determine where AI can enhance 
+knowledge and understanding of 
+content standards when embedded into 
+instructional practices. 
+Evaluate where AI is being used within 
+industries and embed those tools and 
+learning experiences within courses. 
+Ensure equitable access to age-
+appropriate, vetted AI tools across 
+grade levels and content areas. 
+Support cross-disciplinary 
+collaboration to plan integrated AI-
+enhanced units. 
+
+AI lIteRAcY: teAcHIng wItH AI 
+44 
+FocUs AReA: cRItIcAl tHInkIng And etHIcAl Use 
+Embedding AI-related reflection, ethics, and transparency into instruction. 
+Create and/or curate lessons for 
+students focused on fairness, 
+authorship, and bias when using AI. 
+Include ethical AI use expectations in 
+classroom technology guidelines and 
+media literacy policies. 
+Guide teachers in modeling and 
+facilitating conversations when using 
+AI as a resource. 
+Encourage regular student reflection on 
+how AI shapes learning, feedback, and/ 
+or outcomes. 
+FocUs AReA: teAcHeR PRActIce And InstRUctIonAl desIgn 
+Supporting educators in co-designing instruction with AI for engagement, differentiation, and inclusion. 
+Curate example use cases that show 
+how AI can support Universal Design 
+for Learning. 
+Offer professional development, 
+preferably with a job-embedded 
+component, on designing AI-integrated 
+lessons and assignments. 
+Allow for use of AI in lesson planning, 
+feedback cycles, or assessment 
+design—paired with reflection. 
+Facilitate teacher-led professional 
+learning communities (PLCs) and/or 
+coaching cycles to share AI-enhanced 
+strategies and adaptations. 
+
+AI lIteRAcY: teAcHIng wItH AI 
+45 
+FocUs AReA: stUdent AI Use And leARnIng desIgn 
+Helping students use AI thoughtfully to support inquiry, creativity, and iterative learning. 
+Incorporate metacognitive prompts 
+about AI use into projects and 
+classroom activities. 
+Shift emphasis from final product 
+to exploration, reflection, and peer 
+collaboration. 
+Provide task scaffolds and classroom 
+routines that position AI as a thought 
+partner—not an answer engine. 
+FocUs AReA: Assessment And IntegRItY In An AI-RIcH enVIRonment 
+Redesigning classroom assessment to reflect process, transparency, and ethical AI use. 
+Guide development of rubrics that 
+assess process and reasoning as well as 
+ethical use of AI tools. 
+Pilot assessment formats where 
+students explain, justify, or annotate 
+their use of AI. 
+Provide teachers with alternatives 
+to detection tools that emphasize 
+transparency and trust. 
+Encourage grading practices that value 
+reflection, revision, and strategic AI 
+engagement. 
+
+AI lIteRAcY: teAcHIng wItH AI 
+46 
+KEY QUESTIONS FOR DISTRICT TEAMS TO DISCUSS 
+Use these discussion prompts to guide conversations about how AI tools are used in instruction. Focus on developing 
+shared language, instructional alignment, and capacity across roles—while ensuring AI use supports equity, ethics, and 
+grade-appropriate student-centered learning. 
+• 
+Clarify how your district defines teaching with AI and how this fits within your broader instructional vision. 
+How are teachers and leaders making sense of the opportunities and risks of using AI as part of the learning 
+process? If applicable, describe how AI use in the classroom aligns with your district’s Portrait of a Learner, 
+Portrait of a Graduate or Portrait of an Educator. How is this alignment communicated and reinforced across 
+instructional decisions? 
+• 
+Explain how your district supports teacher learning about AI-integrated instruction. What professional 
+development, peer learning, or coaching opportunities focus specifically on classroom use? 
+• 
+Discuss how your district ensures that students from all backgrounds have meaningful opportunities to learn 
+with AI. What barriers exist in instructional use, and how are you addressing them? 
+GOING DEEPER: ADDITIONAL QUESTIONS FOR REFLECTION 
+• 
+Describe how AI use in the classroom aligns with your district’s goals for digital citizenship, academic 
+integrity, and equity. How is this alignment communicated and reinforced across instructional decisions? 
+• 
+Explain how your district identifies the instructional competencies needed to teach effectively with AI. What 
+support is available for teachers learning how to design AI-enhanced lessons or evaluate AI outputs? 
+• 
+Discuss whether your district is using a consistent framework to guide the instructional use of AI. How are 
+you helping educators understand when, why, and how to use AI tools in alignment with and to enhance learning 
+outcomes? 
+• 
+Describe how AI is integrated into curriculum planning, not just treated as a standalone technology skill. In 
+what ways is AI use most relevant in particular disciplines, and how are teams planning collaboratively to integrate 
+its use? 
+• 
+Discuss how all staff (e.g., librarians, instructional assistants, counselors) are supported in understanding the 
+implications of AI for student learning. How are these roles included in capacity-building efforts? 
+• 
+Describe how students are engaged in shaping how AI is used in learning. How do students provide feedback, 
+co-create norms, or engage in inquiry-based AI learning? 
+• 
+Explain how families and community members are informed about and invited into conversations about 
+classroom AI use. What communications or events helped build understanding and trust? 
+• 
+Identify partnerships that can support the instructional use of AI through real-world connections. How 
+might local organizations, industry partners, or higher education institutions help expand student opportunities and/ 
+or provide teachers with the knowledge and understanding of how AI tools are being used across industries? 
+• 
+Describe how your district ensures that multilingual learners, students with disabilities, and other 
+historically underserved groups are fully supported in AI-integrated instruction. How are tools selected, 
+adapted, or supplemented to support diverse learners? 
+
+AI lIteRAcY: teAcHIng wItH AI 
+47 
+SUPPLEMENTAL RESOURCES 
+AI Literacy: A Framework to Understand, Evaluate, and Use Emerging Technology (Digital Promise): A 
+research-informed guide designed to help educational leaders foster AI literacy in their schools. The framework 
+focuses on three core areas: understanding, evaluating, and using AI. The framework empowers educators and 
+students to critically and responsibly interact with AI tools. 
+Empowering Learners for the Age of AI: An AI Literacy Framework for Primary and Secondary Education 
+(TeachAI): Provides a comprehensive, interdisciplinary guide for developing AI literacy in primary and secondary 
+education, aligning with international standards like the EU AI Act and the OECD’s digital competence goals. 
+It outlines essential knowledge, skills, and attitudes learners need to engage with, create, manage, and design AI 
+systems responsibly. Districts can use this framework as a foundational resource to integrate AI literacy into curricula, 
+professional development, and policy, fostering a human-centered, ethical approach to AI in education. 
+Washington Implementing AI: A Practical Guide for the Classroom (OSPI): Useful for teaching with AI due to 
+its central human-centered approach and detailed frameworks for practical classroom integration. It provides a 5-Step 
+Scaffolding Scale and Example Assignment Matrix for educators to guide student AI use, links AI to pedagogical 
+strategies like differentiation and Universal Design for Learning, and offers explicit guidance on ethical use, 
+assignments, and assessment for teachers. It also supports integrating AI across subjects and addressing equitable 
+access through pedagogical approaches. 
+Mississippi Artificial Intelligence: Guidance for K-12 Classrooms (Mississippi Department of Education): 
+Offers actionable strategies for teachers and administrators to leverage AI tools across key pedagogical functions, 
+presenting specific examples organized by digital learning components like Standards-Aligned Content, Active 
+Learning, Formative Assessment, and Accessibility. It details how AI can support teachers in areas like lesson 
+planning, differentiation, assessment analysis, and providing timely feedback, while also outlining student uses for 
+personalization, research, and accessibility. The guide emphasizes digital citizenship and PD for effective classroom 
+implementation. 
+Artificial Intelligence in Louisiana Schools: Guidelines for K-12 Schools (LDE, 2024): Offers a structured AI 
+Integration Tiered Approach, linking AI use levels (Empowered, Enhanced, Assisted, Prohibited) to the SAMR model 
+with content examples to guide pedagogical choices (p. 5-8). It positions AI as a partner to empower educators and 
+students, emphasizes safeguards, monitoring, and transparency in classroom use, and highlights the potential of AI to 
+support students with exceptionalities and multilingual learners. 
+Massachusetts AI Literacy for Educators: The Massachusetts Department of Elementary and Secondary 
+Education, Office of Educational Technology, in partnership with the Collaborative for Educational Services (CES), 
+and AI Consultant, Greg, Kuloweic, developed this resource as an introduction to AI literacy for Massachusetts 
+educators. This resource helps educators build AI literacy through practical support, real-world examples, and guided 
+reflection. This is not a classroom toolkit — instead, the focus is on developing an understanding of AI. 
+
+sectIon 
+Academic Integrity 
+
+AcAdemIc IntegRItY 
+49 
+Academic Integrity 
+WHY THIS MATTERS 
+AI tools are reshaping how students write, create, and engage with content. With a few prompts, students can generate 
+summaries, solve problems, or draft essays—challenging long-held assumptions about originality and authorship in 
+education. This reality presents an opportunity to promote ethical learning and reinforce academic integrity. That means 
+helping students reflect on their process, make intentional choices, and take ownership of their learning—even when AI is 
+part of it. 
+Students often struggle with basic citation, paraphrasing, and attribution—even before the introduction of generative AI. 
+As AI becomes more prevalent, guidance will evolve to clarify when to cite, when to quote, and how to disclose tool use 
+transparently and appropriately. This shift includes modeling how AI contributions differ from traditional sources and 
+when citation is required. 
+It is also important to acknowledge the social dynamics around disclosure. Research suggests that students who openly 
+share their use of AI are sometimes judged more harshly, leading to reluctance to be transparent.5 This consideration is 
+important as schools work to create cultures where honesty is normalized and met with trust—not suspicion. 
+Finally, while AI detection tools may seem like a quick fix, they are often inaccurate, reinforce punitive mindsets, and 
+undermine a culture of learning. A culture of integrity centered on relationships, reflection, and instruction in the AI era 
+requires more than rules. It requires shared understanding, teacher modeling, inclusive norms, and systems that reward 
+transparency rather than punish it. Schools can move beyond detection and toward deeper engagement with thinking, 
+authorship, and ethical collaboration with tools. 
+CORE DISTRICT COMMITMENTS 
+• 
+Define and model ethical AI use 
+• 
+Create safe spaces for disclosure 
+• 
+Teach academic integrity as a skill 
+• 
+Redesign assessments for process and thinking 
+• 
+Discourage AI detection tools 
+• 
+Support educators with training and tools 
+5 
+gonsalves, c. (2024). Addressing student non-compliance in AI use declarations: implications for academic integrity and assessment in higher 
+education. Assessment & evaluation In Higher education. https://doi.org/10.1080/02602938.2024.2415654 
+
+AcAdemIc IntegRItY 
+50
+LOCAL IMPLEMENTATION: ACTION STEPS TO GET STARTED 
+FocUs AReA: deFIne And model etHIcAl AI Use 
+Creating clear expectations for responsible use and helping students understand how, when, and why to disclose AI involvement. 
+Establish a district-wide expectation 
+around when to disclose the use of AI 
+(e.g., content generation, process aid, 
+informational use, tool used). 
+Based on the tool or application, define 
+consistent citation and attribution 
+practices across grade levels and 
+disciplines, where appropriate, and 
+encourage use as tools rather than as 
+sources of knowledge or facts that are 
+referenced. 
+Communicate expectations in student 
+handbooks, academic integrity policies, 
+syllabi, and classroom norms. 
+Help educators model disclosure by 
+explicitly identifying how they use AI 
+in their own work. 
+FocUs AReA: RedesIgn Assessments FoR PRocess And tHInkIng 
+Revising tasks and rubrics to center reflection, metacognition, and student decision-making over final output. 
+Lead district- and school-level 
+discussions about shifting to process-
+based and AI-aware assessments. 
+Provide exemplar rubrics and model 
+assignments that reward transparency, 
+reasoning, and creativity. 
+Encourage student reflection on their 
+use of AI—what, why, and how it 
+supported their thinking. 
+Create opportunities for students to 
+share drafts, decisions, and challenges 
+as part of assessment. 
+
+AcAdemIc IntegRItY 
+51 
+FocUs AReA: teAcH And scAFFold IntegRItY 
+Supporting students in developing the skills, vocabulary, and ethical reasoning to make responsible choices with AI. 
+Embed AI integrity, authorship, and 
+citation topics in ELA, social studies, 
+science, digital citizenship, and other 
+curricula. 
+Provide teachers with lessons and 
+materials on how to contrast student vs. 
+AI-generated work. 
+Offer professional development 
+that helps educators scaffold ethical 
+decision-making across grade bands. 
+Support cross-curricular units or 
+inquiry projects that explore ethical use 
+of emerging technologies. 
+FocUs AReA: FosteR A cUltURe oF sAFe dIsclosURe 
+Encouraging open conversations and building trust-based systems that normalize responsible AI use. 
+Publicly adopt a district stance 
+that supports honest disclosure and 
+discussion. 
+Eliminate reliance on AI detection tools 
+and instead use instructional tools and 
+clear communication of expectations to 
+promote reflection. 
+Facilitate classroom dialogues and 
+norm-setting activities focused on clear 
+expectations, transparency and integrity 
+in AI use. 
+Engage families in conversations about 
+academic integrity and AI to build 
+shared understanding and trust. 
+
+AcAdemIc IntegRItY 
+52 
+FocUs AReA: sUPPoRt edUcAtoRs wItH tools And PRoFessIonAl deVeloPment 
+Equipping teachers with the resources, time, and support needed to guide students through AI-integrated learning with integrity. 
+Provide role-specific professional 
+development on guiding AI-
+integrated student work and modeling 
+transparency. 
+Share curated resources: sample tasks, 
+disclosure templates, rubric language, 
+and reflection prompts. 
+Build time into professional learning 
+communities (PLCs) or content teams 
+for educators to co-design integrity-
+centered instructional approaches (e.g., 
+honesty, respect, and responsibility) 
+that reduces over-reliance on AI-
+detection tools. 
+Encourage educators to share their 
+own AI use and model ethical 
+decision-making during planning and 
+instruction. 
+KEY QUESTIONS FOR DISTRICT TEAMS TO DISCUSS 
+Use the following prompts to guide your team’s reflection on academic integrity in an AI-rich environment. These 
+questions are designed to support ethical, inclusive, and instructionally grounded decision-making across classrooms and 
+policies. 
+• 
+Discuss how your district defines appropriate AI use and disclosure in student work. How are expectations 
+communicated across schools, grade levels, and content areas, particularly as AI becomes integrated into 
+productivity and publishing tools? 
+• 
+Explain how students are taught to recognize ethical boundaries and take ownership of their work when 
+using AI. What lessons, discussions, or modeling support this learning? 
+• 
+Describe your district’s stance on AI detection tools. How are you balancing the need for academic integrity with 
+student agency and trust? 
+
+AcAdemIc IntegRItY 
+53 
+GOING DEEPER: ADDITIONAL QUESTIONS FOR REFLECTION 
+• 
+Describe how your district is shifting assessments to value process, metacognition, and transparency. How 
+are rubrics and assignments being adapted to reflect this? 
+• 
+Discuss how your district creates a safe culture for students to disclose AI use. What signals or systems 
+communicate that honesty is supported—not punished? How is your district fostering a culture of transparency 
+around AI use that protects students from punitive responses and instead encourages ethical reflection and 
+responsible attribution? 
+• 
+Explain how educators are supported in guiding students through ethical AI use. What professional learning, 
+collaboration, or tools are helping them lead this work? How are educators supported to navigate and teach 
+emerging norms in academic publishing and scholarship related to AI-generated content? Are there examples or 
+models being used from higher education or journalism? 
+• 
+Discuss how your district supports students who struggle with foundational citation skills including quoting, 
+paraphrasing, and citing sources. How are these approaches evolving in the context of AI-assisted writing? 
+• 
+Discuss how families and communities are included in conversations about AI and academic integrity. How 
+is transparency extended beyond the classroom? 
+• 
+Describe how your district’s integrity policies evolve as new AI capabilities emerge. Who is responsible for 
+ensuring your approach remains inclusive, adaptive, and values-driven? 
+SUPPLEMENTAL RESOURCES 
+Guidance and Considerations for Using Artificial Intelligence in Oklahoma K-12 Schools (Oklahoma Education, 
+April 2024): Demonstrates a practical tool for academic integrity: the AI Acceptable Use Rating Scale, which clearly 
+defines levels of acceptable AI use from “No AI Use” to “Full AI Use with Human Oversight.” For each level, it 
+outlines specific Disclosure Requirements, such as including a statement, submitting links to AI chats, or citing AI-
+created content. 
+Guidance, Considerations, and Intentions for the Use of Artificial Intelligence in West Virginia Schools 
+(WVDE, March 2025): Focuses on updating existing policies to address AI and academic integrity, recommending 
+revisiting definitions of cheating and plagiarism. It explicitly advises educators to refrain from using AI detection 
+tools due to reliability concerns and requires students and teachers to openly acknowledge and describe AI usage, 
+providing sample citation resources for MLA, APA, and Chicago styles. The document also suggests restructuring 
+assignments to require personal context or original data to reduce opportunities for plagiarism. 
+Colorado Roadmap for AI in Education: Advocates for districts to rethink traditional notions of plagiarism and 
+cheating and instead emphasize how students can responsibly use AI as a tool. Key recommendations include 
+developing policy for transparent and ethical use, clearly defining acceptable student uses, and teaching students how 
+to verify AI-generated information for truthfulness. The guidance suggests reviewing and updating existing academic 
+integrity, conduct, and discipline policies rather than necessarily creating entirely new ones, focusing on shared 
+understanding and clear expectations for disclosure and responsible use. Also includes links to resources such as a 
+Framework for Improving the Role of Teaching with AI. 
+
+sectIon 
+district operations 
+
+dIstRIct oPeRAtIons 
+55 
+District Operations 
+WHY THIS MATTERS 
+As AI becomes embedded across educational tools and systems, its influence extends well beyond the classroom. AI 
+is increasingly embedded in the tools and systems that districts use for budgeting, staffing, resource allocation, and 
+operational decision-making. Often invisible, these systems use predictive modeling, automation, and recommendation 
+algorithms to support leaders—but they also introduce risks related to bias, transparency, privacy, and accountability. 
+AI can help districts forecast trends, streamline processes, and surface patterns in data that support strategic planning. 
+However, without thoughtful oversight, AI systems may reflect flawed assumptions, limit human discretion, or reinforce 
+inequities in funding, hiring, or access to services. 
+To maintain consistent, responsible use across these domains, districts may seek to define clear oversight roles for AI-
+related decisions, ensure coordination across departments, and establish shared implementation principles. This cross­
+cutting alignment and strategic oversight includes tracking where AI is in use, documenting how decisions are made, 
+and preparing to explain or revise those decisions when necessary. This coordinating focus can be integrated into policy 
+and planning efforts as a foundational practice that ensures AI supports district values across all operational areas. 
+Approaching operational uses of AI with the same attention to ethical principles, communication, equity, and legality as 
+with instructional tools offers a foundation for transparent, human-centered oversight any time that AI influences resource 
+decisions affecting students, staff, and schools. 
+CORE DISTRICT COMMITMENTS 
+• 
+Ensure transparency and oversight 
+• 
+Support human judgment and review 
+• 
+Monitor for bias and equity risks 
+• 
+Strengthen data literacy and interpretation 
+• 
+Use responsible procurement practices 
+• 
+Align with legal requirements and community values 
+
+dIstRIct oPeRAtIons 
+56 
+LOCAL IMPLEMENTATION: ACTION STEPS TO GET STARTED 
+FocUs AReA: BUdgetIng And FInAncIAl PlAnnIng 
+Ensuring that AI-informed financial tools are transparent, equitable, and responsive to community needs. 
+Review data sources and assumptions 
+behind AI-generated financial 
+projections. 
+Assess whether automated 
+recommendations contribute to or help 
+resolve disparities across schools or 
+student groups. 
+Create processes to ensure financial 
+forecasts remain flexible and 
+responsive to demographic or policy 
+shifts. 
+Train finance teams to interpret outputs 
+with attention to equity and community 
+impact. 
+FocUs AReA: HUmAn ResoURces And HIRIng 
+Centering human judgment and legal compliance in AI-supported personnel decisions. 
+Audit all AI-assisted HR systems for 
+biased data sets, opaque algorithms, 
+and adverse impacts. 
+Develop clear policies that define 
+when and how human review must be 
+incorporated in hiring and evaluation 
+decisions. 
+Disclose AI use to job applicants 
+and staff and offer alternatives or 
+accommodations as needed. 
+Provide HR staff with training on how 
+to evaluate and monitor AI-supported 
+platforms. 
+Offer professional learning for 
+principals and central office staff on the 
+responsible use of AI in evaluations, 
+including legal, ethical, and privacy 
+considerations. 
+
+dIstRIct oPeRAtIons 
+57 
+FocUs AReA: dAtA Use And dAsHBoARds 
+Supporting data literacy and fostering transparency in AI-generated insights used for planning and decision-making. 
+Train school and district leaders 
+to interpret AI-generated data and 
+understand system limitations. 
+Establish review cycles to evaluate the 
+accuracy, usefulness, and fairness of 
+recommendation systems. 
+Prioritize tools that surface model 
+assumptions, input sources, and known 
+limitations to end users. 
+Use data collaboratively— ensuring 
+school-based leaders and teams are 
+involved in review and response. 
+FocUs AReA: PRocURement And VendoR mAnAgement 
+Embedding transparency, legality, and ethical safeguards into purchasing decisions. 
+Require vendors to disclose where and 
+how AI is used in their platforms or 
+services. 
+Ask vendors to provide details 
+on model training, data sources, 
+governance, and bias mitigation 
+strategies. 
+Include contract language requiring 
+compliance with FERPA, 603 CMR 
+23.00, and all applicable data protection 
+laws. 
+Establish a procurement review team 
+that includes instructional, legal, and 
+equity perspectives for vetting tools 
+that include the use of AI. 
+
+dIstRIct oPeRAtIons 
+58 
+Focus Area: Cross-Departmental and 
+Strategic Oversight 
+Ensuring departments are engaging 
+in collaborative decision-making and 
+oversight. 
+Determine how AI use across 
+operational departments reflects the 
+district’s core values such as equity, 
+transparency, and human-centered 
+leadership. 
+Engage a cross-departmental team that 
+includes a lead from each department 
+responsible for coordinating AI 
+practices across the district. 
+KEY QUESTIONS FOR DISTRICT TEAMS TO DISCUSS 
+Use the prompts below to guide discussion about how AI is embedded in operational systems and decision-making. Focus 
+on transparency, equity, legal compliance, and the role of human judgment in applying AI-generated insights. 
+BUDGETING AND FINANCIAL PLANNING 
+• 
+Describe how your district uses AI-supported platforms for financial forecasting, budget modeling, or 
+resource allocation. What assumptions or data sources drive those projections, and how transparent are they to 
+stakeholders? 
+• 
+Discuss how AI-generated budgeting insights may affect funding decisions between schools or student 
+groups. Are these systems helping to reduce or reinforcing existing disparities? 
+• 
+Explain how flexibility is preserved in budgeting decisions influenced by AI. How do you avoid rigid, formula-
+based allocations when context or equity considerations call for discretion? 
+HUMAN RESOURCES AND HIRING 
+• 
+Identify any AI-supported hiring or evaluation tools currently in use in your district. How are these tools 
+evaluated for legal compliance, accuracy, and bias? 
+• 
+Describe how your district ensures that all HR decisions involve meaningful human judgment. What 
+safeguards are in place to preserve fairness and discretion? 
+• 
+Explain how applicants and employees are informed when AI is used in the hiring or evaluation process. 
+What steps has the district taken to ensure transparency and trust? 
+DATA USE AND DASHBOARDS 
+• 
+Discuss how your leadership teams are trained to interpret AI-generated insights and dashboards. What 
+supports exist to ensure insights are contextualized, not over-relied upon? 
+• 
+Explain how automated recommendations are reviewed and monitored. How do you check for 
+misinterpretations or unintended consequences? 
+• 
+Describe how your dashboards communicate the limitations of AI-generated predictions. Are users able to 
+understand where the data comes from and how it should (or should not) be used? 
+
+dIstRIct oPeRAtIons 
+59 
+PROCUREMENT AND VENDOR MANAGEMENT 
+• 
+Review how your current procurement processes account for AI. Do RFPs and purchasing decisions require 
+vendors to disclose where and how AI is embedded in their tools? 
+• 
+Explain how vendors are vetted regarding AI model training, data handling, and equity or accessibility 
+safeguards. What questions or criteria are used? 
+• 
+Describe how contract language protects student data privacy when AI is involved. How do you ensure 
+compliance with FERPA, 603 CMR 23.00, and related laws? 
+CROSS-CUTTING AND STRATEGIC OVERSIGHT 
+• 
+Discuss how your district ensures that AI use in operations reflects core values such as equity, transparency, 
+and human-centered leadership. What principles guide implementation across departments? 
+• 
+Identify who is responsible for coordinating operational AI practices across departments. How is oversight 
+structured, and how is consistency ensured? 
+• 
+Describe how decisions involving AI are documented. How is your district preparing to explain or defend those 
+decisions publicly if needed? 
+SUPPLEMENTAL RESOURCE 
+The K-12 Gen AI Maturity Tool developed by CoSN and the Council of the Great City Schools offers supplemental 
+resources for work across departments. The tool provides a clear, domain-based rubric to assess and improve district 
+capacity in operational areas such as procurement, staffing, and data governance. It provides detailed maturity 
+benchmarks and action recommendations for ethical procurement, AI-related vendor oversight, compliance processes, 
+financial planning for AI staffing, and continuous staff development. 
+The Framework for Implementing Artificial Intelligence (AI) in K-12 Education developed by the ILO Group, 
+supports various operational departments in a school system. It outlines both district-wide and department-specific 
+strategies for integrating AI, providing practical scenarios and considerations. Departments such as Curriculum & 
+Instruction, Special Education, Student Support Services, Enrollment, Facilities & Operations, Human Resources, 
+Family & Community Engagement, and IT Management can each find tailored guidance to enhance their operations 
+with AI. This framework encourages cross-departmental collaboration to ensure AI is implemented responsibly, 
+equitably, and effectively throughout the educational ecosystem. 
+Artificial Intelligence and Accessibility (Mass.gov): This Massachusetts-specific resource offers guidance on 
+ensuring AI tools meet accessibility standards, outlining best practices for procuring and developing AI products that 
+are compatible with assistive technologies and free from digital barriers for users with disabilities. Districts can use 
+this resource to strengthen procurement processes, and as AI becomes embedded in operational systems, this guidance 
+can help maintain equitable access and legal compliance in technology acquisitions. 
+
+sectIon 
+conclusion 
+
+conclUsIon 
+61 
+Conclusion 
+This guidance is not the final word on AI in education—it’s a foundation for local action and shared learning. The rise of 
+AI in our schools presents both powerful opportunities and complex challenges. It calls on us, as educators and leaders, to 
+think critically, act ethically, and build systems that center equity, transparency, and human dignity. 
+Massachusetts has long led with thoughtful innovation in public education. As AI becomes more deeply embedded in 
+tools, classrooms, and operations, we must approach its use with the same care we bring to every major educational 
+shift—with collaboration, humility, and a clear focus on student learning and well-being. 
+This document offers a roadmap, not a script. Local context matters. Districts will engage with these ideas in different 
+ways, and implementation will evolve as technology, policy, and pedagogy continue to shift. Our hope is that these 
+principles, frameworks, and examples provide a strong starting point for developing guidelines, policies and practices that 
+are both forward-thinking and grounded in community values. 
+We can work together, so that AI supports—not replaces—the relationships, insight, and creativity that define great 
+teaching and learning. The future of education will not be built by machines. It will be built by educators, students, 
+families, and communities who understand how to use these tools wisely—and who never lose sight of the human purpose 
+of education. 
+
+sectIon 
+Appendix: district AI 
+Integration Potential 
+Actions checklists 
+
+APPendIX 
+63 
+Appendix: District AI Integration Potential Actions Checklists 
+IMPLEMENTATION FRAMEWORK FOR SCHOOLS AND DISTRICTS 
+FOCUS AREA: CHANGE MANAGEMENT AND PHASED INTEGRATION 
+Establishing a roadmap for AI adoption that supports gradual, sustainable growth. 
+• 
+Define clear phases of implementation (e.g., exploration, piloting, scale-up) with goals at each stage. 
+• 
+Create an internal timeline that supports reflection, feedback, and mid-course corrections. 
+• 
+Document lessons learned from early pilots to inform next-stage planning. 
+• 
+Embed AI efforts into broader strategic planning processes, including operational goals, technology vision and 
+expectations and instructional improvement cycles. 
+FOCUS AREA: CROSS-FUNCTIONAL LEADERSHIP AND COLLABORATION 
+Creating leadership structures that support coherence and shared responsibility. 
+• 
+Form a cross-departmental implementation team (e.g., instruction, technology, special education, data and 
+assessment, finance, human resources, etc.). 
+• 
+Designate point people in each department to lead and communicate about AI-related work. 
+• 
+Establish regular meeting times to review alignment and surface emerging needs (this could be during already 
+established leadership or team meetings). 
+• 
+Include building leaders and teachers in decision-making and rollout planning. 
+• 
+Establish partnerships with industry partners, policymakers, organizations, families, and students to co-create AI 
+guidance and support shared accountability. 
+FOCUS AREA: RESPONSIVE POLICY AND PRACTICE 
+Ensuring that implementation remains flexible, current, and grounded in everyday classroom realities. 
+• 
+Review and revise policies on a set schedule, incorporating teacher, student, and community feedback. 
+• 
+Ensure policy updates are accompanied by practice tools (e.g., lesson examples, rubrics, planning guides). 
+• 
+Develop teacher-facing implementation guidance that connects policy to daily instruction. 
+• 
+Create mechanisms for schools to pilot, document, and share local adaptations of district guidance. 
+FOCUS AREA: CONTINUOUS MONITORING AND FEEDBACK 
+Embedding structures that support reflection, iteration, and long-term improvement. 
+• 
+Identify clear indicators of progress aligned to each core commitment (e.g., equity, literacy, access). 
+• 
+Use student, teacher, and leader feedback to refine strategies, resources, and tools over time. 
+• 
+Develop a plan for transparent public reporting on AI integration, risks, and successes. 
+• 
+Facilitate periodic learning cycles (e.g., school-year checkpoints) to adapt plans based on data. 
+
+APPendIX 
+64 
+EQUITY AND AI: ADDRESSING HARMFUL BIAS AND ACCESS 
+FOCUS AREA: ACCESS DIVIDE 
+Ensuring equitable access to devices, internet, and inclusive digital content. 
+• 
+Audit device, internet, and assistive tech access across all schools. 
+• 
+Align tools with civil rights and accessibility standards (IEP, 504, MLL needs). 
+• 
+Prioritize infrastructure in areas where students face barriers to equitable digital access, including consistent 
+internet connectivity and access to appropriate devices. 
+• 
+Use disaggregated data to identify and close access gaps. 
+FOCUS AREA: USE DIVIDE 
+Ensuring inclusive and meaningful student and educator use of AI tools. 
+• 
+Offer professional learning on equitable, creative, and ethical AI use. 
+• 
+Use AI tools to support Universal Design for Learning principles. 
+• 
+Analyze patterns in AI use across student groups. 
+• 
+Use student and teacher feedback to shape classroom AI integration. 
+FOCUS AREA: DESIGN DIVIDE 
+Ensuring inclusive design of tools and curriculum, with attention to bias and community voice. 
+• 
+Require harmful bias audits for AI tools. 
+• 
+Apply EdTech quality indicators (safe, evidence-based, inclusive, usable, interoperable). 
+• 
+Train educators to detect and challenge algorithmic bias. 
+• 
+Host student and family focus groups on AI opportunities and risks. 
+• 
+Publicly share how community input shapes tool selection. 
+LEGAL FOUNDATIONS FOR AI USE 
+FOCUS AREA: COMPLIANCE WITH FEDERAL AND STATE LAWS 
+Clarifying how existing legal frameworks apply to AI tools and ensuring that all uses of AI align with federal and state 
+protections. 
+• 
+Assess how FERPA, COPPA, PPRA, IDEA, Section 504, ADA, Title VI, Title IX, EEO, and CIPA apply to AI tools 
+in use. 
+• 
+Review Massachusetts laws as they apply to AI-generated content. 
+• 
+Convene a cross-functional compliance review team. 
+
+APPendIX 
+65 
+FOCUS AREA: ONGOING LEGAL AND DATA AUDITS 
+Establishing regular review processes to assess legal compliance, identify risks, and ensure documentation of how AI 
+systems handle sensitive data. 
+• 
+Audit existing AI-related tools and vendor agreements for privacy, accessibility, and anti-discrimination 
+compliance. 
+• 
+Determine whether any AI-generated content qualifies as educational records or public records. 
+FOCUS AREA: INTEGRATION OF AI GUIDANCE INTO EXISTING POLICIES 
+Embedding AI-related guidance into existing policies and documents so that expectations for use are clear, current, and 
+adaptable. 
+• 
+Update policies that may be impacted by the use of AI such as responsible/acceptable use, cybersecurity, data 
+privacy, harassment and bullying, etc. 
+• 
+Update guidance documents such as handbooks, syllabi, codes of conduct, etc. 
+• 
+Define age-appropriate, role-specific expectations for AI use, considering appropriate DLCS skills in the process. 
+• 
+Build flexibility into language to address evolving tools and capabilities. 
+FOCUS AREA: INCREASED UNDERSTANDING OF FEDERAL AND STATE LAWS 
+Providing educators and staff with accessible, role-specific information to navigate the legal responsibilities associated 
+with AI use. 
+• 
+Deliver training on legal risks and responsibilities tied to AI use. 
+• 
+Create and share short, accessible summaries of key laws and their implications. 
+• 
+Provide a feedback or flagging mechanism for staff concerns. 
+FOCUS AREA: ACCESSIBILITY FOR ALL STUDENTS 
+Ensuring that all AI tools and platforms meet accessibility requirements and serve the needs of students with disabilities 
+and multilingual learners. 
+• 
+Require all AI tools to meet IDEA, ADA, and 504 accessibility standards. 
+• 
+Involve special education and multilingual learner support teams in procurement and evaluation. 
+• 
+Confirm AI tools and platforms for compatibility with assistive technology before deployment. 
+FOCUS AREA: OVERSIGHT AND ACCOUNTABILITY STRUCTURES 
+Creating internal structures and designated roles to monitor legal compliance, review practices, and ensure cross-
+functional accountability. 
+• 
+Designate an AI legal compliance lead or cross-departmental working group. 
+• 
+Establish routine policy and contract review timelines. 
+• 
+Participate in state or regional AI-legal learning networks. 
+
+APPendIX 
+66 
+FOCUS AREA: TRANSPARENCY AND PUBLIC ACCOUNTABILITY 
+Building systems to document, explain, and communicate AI use in ways that promote public trust and fulfill legal 
+responsibilities. 
+• 
+Determine how AI-generated content or decisions are documented and stored. 
+• 
+Communicate how AI tools are selected, governed, and evaluated. 
+• 
+Ensure vendor contracts clearly define AI capabilities, data use, and public accountability terms. 
+AI LITERACY: TEACHING ABOUT AI 
+FOCUS AREA: DEFINE AI LITERACY GOALS 
+Establishing a shared understanding of AI literacy for students, educators, leaders, families, and community partners. 
+• 
+Identify AI literacy competencies for students, educators, support staff, families, and leaders. 
+• 
+Align student outcomes with both Digital Literacy and Computer Science (DLCS) standards as detailed in the 
+Massachusetts DLCS frameworks ensuring a deeper understanding of the foundations of AI. 
+• 
+Define role-specific expectations for school leaders, instructional staff, and community partners. 
+• 
+Create shared language for staff and students to describe responsible AI use and risks based on understanding how 
+AI is built. 
+FOCUS AREA: CURRICULUM AND INSTRUCTIONAL INTEGRATION 
+Embedding AI literacy into curriculum planning, media literacy, and classroom practice. 
+• 
+Agree on a guiding framework to organize district-wide AI literacy. 
+• 
+Integrate AI topics such as bias, ethics, misinformation, data privacy, algorithm use, and environmental impacts 
+into instructional planning. 
+• 
+Collaborate with curriculum teams to embed AI literacy into units across grade levels and content areas. 
+• 
+Ensure instructional materials and activities reflect cultural responsiveness and accessibility. 
+FOCUS AREA: PROFESSIONAL LEARNING FOR EDUCATORS AND STAFF 
+Building staff confidence and competence to teach, model, and support AI literacy. 
+• 
+Offer differentiated professional learning for teachers, administrators, and non-instructional staff. 
+• 
+Provide coaching, peer collaboration, and shared planning time focused on AI literacy practices. 
+• 
+Create quick-reference resources tailored to various staff roles and the ways in which they may interact with AI. 
+• 
+Support instructional leaders in evaluating AI tools and guiding responsible classroom use. 
+
+APPendIX 
+67 
+FOCUS AREA: STUDENT ENGAGEMENT AND CO-DESIGN 
+Positioning students as active learners, critical users, and co-creators in AI literacy efforts. 
+• 
+Engage students in scenario-based learning that includes critical evaluation of AI tools. 
+• 
+Invite students to co-create classroom norms for AI use and academic integrity. 
+• 
+Encourage student reflection on authorship, fairness, and bias in AI-generated content. 
+• 
+Create space for students to design and lead projects exploring ethical AI use. 
+• 
+Create opportunities for students to design and implement coding projects that integrate AI services. 
+FOCUS AREA: FAMILY AND COMMUNITY ENGAGEMENT 
+Making AI literacy visible, inclusive, and connected to real-world applications through partnerships. 
+• 
+Host AI-focused workshops and listening sessions with multilingual supports. 
+• 
+Share accessible, plain-language communications that explain AI’s role in instruction. 
+• 
+Partner with local civic, business, and higher education organizations to connect AI learning to real-world 
+pathways. 
+• 
+Build district-community dialogue around student AI literacy as part of future readiness. 
+AI LITERACY: TEACHING WITH AI 
+FOCUS AREA: CURRICULUM ALIGNMENT AND ACCESS 
+Aligning AI use with academic standards and ensuring equitable access to meaningful tools. 
+• 
+Align classroom AI use with both curriculum frameworks and Digital Literacy and Computer Science standards. 
+• 
+Identify subject areas where AI enhances inquiry, creativity, and/or analysis. 
+• 
+Determine where AI can enhance knowledge and understanding of content standards when embedded into 
+instructional practices. 
+• 
+Evaluate where AI is being used within industries and embed those tools and learning experiences within courses. 
+• 
+Ensure equitable access to age-appropriate, vetted AI tools across grade levels and content areas. 
+• 
+Support cross-disciplinary collaboration to plan integrated AI-enhanced units. 
+FOCUS AREA: CRITICAL THINKING AND ETHICAL USE 
+Embedding AI-related reflection, ethics, and transparency into instruction. 
+• 
+Create and/or curate lessons for students focused on fairness, authorship, and bias when using AI. 
+• 
+Include ethical AI use expectations in classroom technology guidelines and media literacy policies. 
+• 
+Guide teachers in modeling and facilitating conversations when using AI as a resource for decision-making. 
+• 
+Encourage regular student reflection on how AI shapes learning, feedback, or outcomes. 
+
+APPendIX 
+68 
+FOCUS AREA: TEACHER PRACTICE AND INSTRUCTIONAL DESIGN 
+Supporting educators in co-designing instruction with AI for engagement, differentiation, and inclusion. 
+• 
+Curate example use cases that show how AI can support Universal Design for Learning. 
+• 
+Offer professional development, preferably with a job-embedded component, on designing AI-integrated lessons 
+and assignments. 
+• 
+Allow for use of AI in lesson planning, feedback cycles, or assessment design—paired with reflection. 
+• 
+Facilitate teacher-led professional learning communities (PLCs) and/or coaching cycles to share AI-enhanced 
+strategies and adaptations. 
+FOCUS AREA: STUDENT AI USE AND LEARNING DESIGN 
+Helping students use AI thoughtfully to support inquiry, creativity, and iterative learning. 
+• 
+Design student assignments where AI supports brainstorming, drafting, and revision. 
+• 
+Incorporate metacognitive prompts about AI use into projects and classroom activities. 
+• 
+Shift emphasis from final product to exploration, reflection, and peer collaboration. 
+• 
+Provide task scaffolds and classroom routines that position AI as a thought partner—not an answer engine. 
+FOCUS AREA: ASSESSMENT AND INTEGRITY IN AN AI-RICH ENVIRONMENT 
+Redesigning classroom assessment to reflect process, transparency, and ethical AI use. 
+• 
+Guide development of rubrics that assess process and reasoning as well as ethical use of AI tools. 
+• 
+Pilot assessment formats where students explain, justify, or annotate their use of AI. 
+• 
+Provide teachers with alternatives to detection tools that emphasize transparency and trust. 
+• 
+Encourage grading practices that value reflection, revision, and strategic AI engagement. 
+ACADEMIC INTEGRITY 
+FOCUS AREA: DEFINE AND MODEL ETHICAL AI USE 
+Creating clear expectations for responsible use and helping students understand how, when, and why to disclose AI 
+involvement. 
+• 
+Establish a district-wide expectation around when to disclose the use of AI (e.g., content generation, process aid, 
+informational use, tool used). 
+• 
+Based on the tool or application, define consistent citation and attribution practices across grade levels and 
+disciplines, where appropriate, and encourage use as tools rather than as sources of knowledge or facts that are 
+referenced. 
+• 
+Communicate expectations in student handbooks, academic integrity policies, syllabi, and classroom norms. 
+• 
+Help educators model disclosure by explicitly identifying how they use AI in their own work. 
+
+APPendIX 
+69 
+FOCUS AREA: REDESIGN ASSESSMENTS FOR PROCESS AND THINKING 
+Revising tasks and rubrics to center reflection, metacognition, and student decision-making over final output. 
+• 
+Lead district- and school-level discussions about shifting to process-based and AI-aware assessments. 
+• 
+Provide exemplar rubrics and model assignments that reward transparency, reasoning, and creativity. 
+• 
+Encourage student reflection on their use of AI—what, why, and how it supported their thinking. 
+• 
+Create opportunities for students to share drafts, decisions, and challenges as part of assessment. 
+• 
+Focus Area: Teach and Scaffold Integrity 
+• 
+Supporting students in developing the skills, vocabulary, and ethical reasoning to make responsible choices with 
+AI. 
+• 
+Embed AI integrity, authorship, and citation topics in ELA, social studies, science, digital citizenship, and other 
+curricula. 
+• 
+Provide teachers with lessons and materials on how to contrast student vs. AI-generated work. 
+• 
+Offer professional development that helps educators scaffold ethical decision-making across grade bands. 
+• 
+Support cross-curricular units or inquiry projects that explore ethical use of emerging technologies. 
+FOCUS AREA: FOSTER A CULTURE OF SAFE DISCLOSURE 
+Encouraging open conversations and building trust-based systems that normalize responsible AI use integrity and without 
+fear. 
+• 
+Publicly adopt a district stance that supports honest disclosure and discussion of uses over punishment or 
+surveillance. 
+• 
+Eliminate reliance on AI detection tools and instead use instructional tools and clear communication of expectations 
+to promote reflection. 
+• 
+Facilitate classroom dialogues and norm-setting activities focused on transparency and integrity. 
+• 
+Engage families in conversations about academic integrity and AI to build shared understanding and trust. 
+Focus Area: Support Educators with Tools and Training 
+Equipping teachers with the resources, time, and support needed to guide students through AI-integrated learning with 
+integrity. 
+• 
+Provide role-specific professional development on guiding AI-integrated student work and modeling transparency. 
+• 
+Share curated resources: sample tasks, disclosure templates, rubric language, and reflection prompts. 
+• 
+Build time into professional learning communities (PLCs) or content teams for educators to co-design integrity-
+centered instructional approaches (e.g., honesty, respect, and responsibility). 
+• 
+Encourage educators to share their own AI use and model ethical decision-making during planning and instruction. 
+
+APPendIX 
+70 
+DISTRICT OPERATIONS 
+FOCUS AREA: BUDGETING AND FINANCIAL PLANNING 
+Ensuring that AI-informed financial tools are transparent, equitable, and responsive to community needs. 
+• 
+Review data sources and assumptions behind AI-generated financial projections. 
+• 
+Assess whether automated recommendations contribute to or help resolve disparities across schools or student 
+groups. 
+• 
+Create processes to ensure financial forecasts remain flexible and responsive to demographic or policy shifts. 
+• 
+Train finance teams to interpret outputs with attention to equity and community impact. 
+FOCUS AREA: HUMAN RESOURCES AND HIRING 
+Centering human judgment and legal compliance in AI-supported personnel decisions. 
+• 
+Audit all AI-assisted HR systems for biased data sets, opaque algorithms, and adverse impacts. 
+• 
+Develop clear policies that define when and how human review must be incorporated in hiring and evaluation 
+decisions. 
+• 
+Disclose AI use to job applicants and staff and offer alternatives or accommodations as needed. 
+• 
+Provide HR staff with training on how to evaluate and monitor AI-supported platforms. 
+• 
+Offer professional learning for principals and central office staff on the responsible use of AI in evaluations, 
+including legal, ethical, and privacy considerations. 
+FOCUS AREA: DATA USE AND DASHBOARDS 
+Supporting data literacy and fostering transparency in AI-generated insights used for planning and decision-making. 
+• 
+Train school and district leaders to interpret AI-generated data and understand system limitations. 
+• 
+Establish review cycles to evaluate the accuracy, usefulness, and fairness of recommendation systems. 
+• 
+Prioritize tools that surface model assumptions, input sources, and known limitations to end users. 
+• 
+Use data collaboratively— ensuring school-based leaders and teams are involved in review and response. 
+FOCUS AREA: PROCUREMENT AND VENDOR MANAGEMENT 
+Embedding transparency, legality, and ethical safeguards into purchasing decisions. 
+• 
+Require vendors to disclose where and how AI is used in their platforms or services. 
+• 
+Ask vendors to provide details on model training, data sources, governance, and bias mitigation strategies. 
+• 
+Include contract language requiring compliance with FERPA, 603 CMR 23.00, and all applicable data protection 
+laws. 
+• 
+Establish a procurement review team that includes instructional, legal, and equity perspectives for vetting AI tools. 
+
+APPendIX 
+71 
+FOCUS AREA: CROSS-DEPARTMENTAL AND STRATEGIC OVERSIGHT 
+Ensuring departments are engaging in collaborative decision-making and oversight. 
+• 
+Determine how AI use across operational departments reflects the district’s core values such as equity, transparency, 
+and human-centered leadership. 
+• 
+Engage a cross-departmental team that includes a lead from each department responsible for coordinating AI 
+practices across the district. 
+
+sectIon 
+supplemental Resources 
+citations 
+
+sUPPlementAl ResoURces cItAtIons 
+73 
+Supplemental Resources Citations 
+AFT. (2025). Commonsense guardrails for using advanced technology in schools. Retrieved May 1, 2025, from https:// 
+www.aft.org/sites/default/files/media/documents/2024/Commonsense_Guardrails_AI_0604.pdf 
+aiEDU. (2024). AI readiness framework: What students, educators, and district leaders need to know. 
+https://www.aiedu.org/ 
+Alabama State Department of Education. (2024). AI PolicyTemplate for local education agencies. ALSDE. https://docs. 
+google.com/document/d/1wvyEfkAxHrGZbYXazcKjfkmbldm1nl9i/edit 
+Bell, S. (2025, April 2). Addressing the digital Divide: 5 goals Every District Must reach. edWeb. Retrieved April 4, 2025, 
+from https://home.edweb.net/addressing-the-digital-divide/ 
+California Department of Education. (2023). Learning with AI, Learning about AI: Information regarding the role of 
+Artificial intelligence (AI) in California K12 education. Retrieved May 17, 2025, from https://www.cde.ca.gov/ci/pl/ 
+aiincalifornia.asp 
+Colorado Education Initiative. (2024). Colorado Roadmap for AI in K-12 Education: Guidance for integrating AI into 
+teaching and learning (pp. 2–4). https://www.coloradoedinitiative.org/wp-content/uploads/2024/08/Colorado-
+Roadmap-for-AI-in-K-12-Education_August-2024.pdf 
+Commonwealth of Massachusetts. (n.d.). Artificial intelligence (AI) and accessibility. Mass.gov. https://www.mass.gov/ 
+info-details/artificial-intelligence-ai-and-accessibility#ai-product-and-software-procurement 
+CoSN & the Council of the Great City Schools. (2024). K-12 Gen AI Maturity Tool [Report]. Retrieved December 9, 
+2024, from https://www.cosn.org/wp-content/uploads/2025/03/K-12-Gen-AI-Maturity-Tool-Final-CC.pdf 
+Digital Promise. (2025, March 24). About the K-12 Framework – digital promise. Retrieved April 4, 2025, from https:// 
+digitalpromise.org/digital-equity/k-12-framework/about-the-k-12-framework/ 
+ILO Group. (2021). Framework for Implementing Artificial Intelligence (AI) in K-12 education. In ILO Group. https:// 
+www.ilogroup.com/wp-content/uploads/2024/03/Printable-Framework-for-Implementing-Artificial-Intelligence-AI-
+in-K-12-Education_v1.0.pdf 
+Louisiana Department of Education. (2024). Artificial intelligence in Louisiana schools: Guidance for K-12 Schools 
+(Report Updated 8.2.24). https://static1.squarespace.com/static/64398599b0c21f1705fb8fb3/t/678fd3181dd807594816 
+5d5e/1737478936269/LA+ldoe-ai-guidance.pdf 
+Mills, K., Ruiz, P., Lee, K., Coenraad, M., Fusco, J., Roschelle, J. & Weisgrau, J. (2024, May). AI Literacy: A Framework 
+to Understand, Evaluate, and Use Emerging Technology. https://doi.org/10.51388/20.500.12265/218 
+
+sUPPlementAl ResoURces cItAtIons 
+74 
+Mississippi Department of Education. (2024). Artificial Intelligence Guidance for K-12 classrooms . https://www. 
+mdek12.org/sites/default/files/Offices/MDE/OTSS/DL/ai_guidance_final.pdf 
+NEA TASK FORCE. (2024). Report of the NEA Task Force on Artificial Intelligence in Education. Retrieved May 1, 
+2025, from https://www.nea.org/sites/default/files/2024-10/nea-ai-task-force-report-2024.pdf 
+North Carolina Department of Public Instruction. (2024). North Carolina Generative AI Implementation 
+Recommendations and Considerations for PK-13 Public Schools. NCDPI. https://go.ncdpi.gov/AI_Guidelines 
+OECD (2025). Empowering learners for the age of AI: An AI literacy framework for primary and secondary education 
+(Review draft). OECD. Paris. https://ailiteracyframework.org 
+Oklahoma State Department of Education. (2024). Guidance and Considerations for using Artificial intelligence in 
+Oklahoma K-12 schools (Version 1.0). https://oklahoma.gov/content/dam/ok/en/osde/documents/services/standards-
+learning/educational-technology/Guidance-and-Considerations-for-Artificial-Intelligence-in-Oklahoma-Schools.pdf 
+Oregon Department of Education. (2023). Generative Artificial Intelligence (AI) in K-12 classrooms. ODE. https://www. 
+oregon.gov/ode/educator-resources/teachingcontent/Documents/ODE_Generative_Artificial_Intelligence_(AI)_ 
+in_K-12_Classrooms_2023.pdf 
+The Education Cooperative (TEC). (2024, December 27). TEC Student Data Privacy Alliance Training Materials. 
+Retrieved April 9, 2025, from https://tec-coop.org/data-privacy/training/ 
+U.S. Department of Education. (2024). Empowering education leaders: A toolkit for safe, ethical, and equitable AI 
+integration. Office of Educational Technology. Retrieved November 13, 2025, from https://static1.squarespace.com/ 
+static/5fac2fdb0da84a28cc76b714/t/67b19468c511655c37438947/1739691115057/US+OET+Empowering+Education 
++Leaders+-+A+Toolkit+for+Safe%2C+Ethical%2C+and+Equitable+AI+Integration.pdf 
+Washington Office of Superintendent of Public Instruction. (2024a). Ethical Considerations for AI: a framework for 
+responsible use. In Human-Centered AI Guidance for K-12 Public Schools (Version 1.0). https://ospi.k12.wa.us/sites/ 
+default/files/2024-06/ai-guidance_ethics.pdf 
+Washington Office of Superintendent of Public Instruction. (2024b). Implementing AI: A Practical guide for the 
+classroom. In Human-Centered AI Guidance for K–12 Public Schools (Version 1.0). https://ospi.k12.wa.us/sites/default/ 
+files/2024-06/ai-guidance_classroom-considerations.pdf 
+West Virginia Department of Education. (2025). Guidance, considerations, and intentions for the use of artificial 
+intelligence in West Virginia schools (Version 1.2). https://wvde.us/sites/default/files/2025-03/WVDE%20AI%20 
+Guidance%201.2%20March%202025.pdf

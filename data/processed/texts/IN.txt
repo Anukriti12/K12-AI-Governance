@@ -1,0 +1,141 @@
+Teaching AI literacy is imperative to developing empowered learners and citizens.
+Knowing when and how to use AI transforms students into versatile problem-solvers
+and promotes critical thinking. 
+AI Literacy is the knowledge, skills, and attitudes associated with how AI works,
+including its principles, concepts, and applications, as well as how to use AI, such as
+its limitations, implications, and ethical considerations.
+How to Use + How it Works
+AI Literacy + Computer Science (CS)
+Artificial Intelligence (AI) Guidance 
+This document presents key considerations related to AI and education.
+Future resources and professional development will be released to
+build on this document. 
+AI LITERACY
+ 
+With AI Literacy, I CAN:
+Personalize my learning
+Assess safety and privacy with 
+apps and data sharing
+Properly cite AI usage when 
+writing or creating
+Prepare for the future of work
+Act as an informed citizen
+With AI/CS integration, I CAN:
+Collect data responsibly
+Break down complex problems
+Analyze data critically
+Identify patterns and trends
+Evaluate the effectiveness of 
+solutions
+Ethically evaluate AI systems to 
+minimize bias
+
+Time
+Feedback
+Personalized Learning
+AI tools inform decisions about teaching and learning, enhancing the
+connection between educators and students while promoting
+personalized and meaningful learning opportunities.
+INSTRUCTION AND LEARNING
+ collect and examine studen
+t data more efficiently, leading to 
+more targeted support.
+ Students have the opportunity to
+ access content at their level
+, supporting both academic 
+recovery and enrichment.
+AI tools streamline common
+ classroom processes, openin
+g more opportunities for buildi
+ng relationships, develop
+ing content, and providing 
+feedback.
+Students using AI tools as a
+ scaffold can open up time fo
+r higher level thinking a
+nd problem solving. 
+ support the feedback process
+, allowing feedback to be mo
+re immediate and actionable. 
+Students receive feedback
+ throughout learning, rathe
+r than at the end, creating mo
+re opportunities to improve and 
+revise.
+Educators
+Students
+
+IMPACT
+“Active use of technology utilizes technology to discover, analyze, and apply learning
+ rather than passively receiving information. It can empower students to tak
+e ownership of their learning, collaborate with peers, and use their skills practically and me
+meaningfully” (NETP, 2024).
+Student Experience
+Educator Experience
+When taught AI principles, students can transfer their
+ learning to places where they see AI being used in their 
+own lives.
+Educators who explore AI tools to assist with classroom
+ tasks will likely be more comfortable discussing AI with 
+students.
+Students can understand how data is used to train AI 
+and how that can lead to biased results.
+Educators can model how to monitor output from AI
+ tools and promote a “human-in-the-loop” approach to 
+making decisions about how and when to use AI.
+Students use AI support at the correct times and can 
+cite it properly.
+Educators can clarify for students what levels of AI 
+support can be used for different assignments.
+Students need to know how to apply AI technologies in 
+their life and career.
+Educators can design instruction to include career 
+connections highlighting AI.
+The ability to use and understand AI effectively is critical to a future
+where students will enroll in higher education, enlist in the military, or
+seek employment in the workforce. 
+
+SECURITY
+Follow local policies regarding
+ student data. Ensure complianc
+e with FERPA/COPPA before using 
+AI with students.
+Ensure students are using AI
+ tools approved for their ag
+e range. 
+Ensure inputs into public-
+facing AI tools are free from
+ personal identifiable 
+information (PII).
+Create a use policy to
+ address best practices when 
+ making decisions about AI 
+implementation.
+Develop a “sandbox” where
+ educators can practice makin
+g decisions about security issu
+es related to AI. 
+Engage parents and caregivers
+ in learning how to talk t
+o children of all ages about AI 
+safety.
+AI tools are powerful but can be exploited by threat actors to gain
+information for a strategic advantage. Consider the information to
+which you are providing access through your queries.
+
+Organizations leading the conversations about AI in education have
+resources to use as a starting point.
+TeachAI is an initiative with code.org, ETS, ISTE, and Khan Academy in coordination with the World
+ Economic Forum to help school leaders and teachers create thoughtful guidance to help thei
+r communities realize the potential benefits of incorporating artificial intelligence (AI) in educational 
+opportunities while understanding and mitigating the potential risks.
+The International Society for Technology in Education (ISTE) developed AI tips for school leaders complete with definitions, questions, and resources.The Internation
+al Society for Technology in Education (ISTE) developed AI tips for school leaders complete with definitions, questions, and resources.
+The Council of the Great City Schools (CGCS) and CoSN (Consortium for 
+The U.S. Department of Education Office of Educational Technology’s new policy report, addresses the clear need for sharing knowledge, engaging educators, and refining technology plans and policies for artificial intelligence (AI) use in education.The U.S. Department of Educa
+tion Office of Educational Technology’s new policy report, addresses the clear need for sharing knowledge, engaging educators, and refining technology plans and policies 
+for artificial intelligence (AI) use in education.
+While not specifically an AI resource, the U.S. Department of Education Office of Educational Technology’s National Educational Technology Plan describes three digital divides and provides recommendations to address each. 
+While not specifically an AI resource, the U.S. Department of Education Office of Educational Techno
+logy’s National Educational Technology Plan describes three digital divides and provides recommendations to address each. 
+RESOURCES
