@@ -1,0 +1,47 @@
+RQ1 STATISTICAL TESTS
+============================================================
+
+H1_hyperlink_distribution:
+{
+  "test": "Chi-square GOF",
+  "chi2": 1352.54,
+  "p": 0.0,
+  "dominant": "nonprofit_professional",
+  "dominant_share": 0.461
+}
+
+H2_production_vs_framework:
+{
+  "test": "Spearman",
+  "r": 0.515,
+  "p": 0.0022,
+  "n": 33
+}
+
+H3_legal_by_region:
+{
+  "test": "Kruskal-Wallis",
+  "H": 1.42,
+  "p": 0.7012
+}
+
+H4_production_over_time:
+{
+  "test": "Spearman",
+  "r": -0.399,
+  "p": 0.0213
+}
+
+H5_production_vs_governance:
+{
+  "test": "Spearman",
+  "r": 0.355,
+  "p": 0.0427
+}
+
+H6_length_vs_framework:
+{
+  "test": "Spearman",
+  "r": 0.553,
+  "p": 0.0008
+}

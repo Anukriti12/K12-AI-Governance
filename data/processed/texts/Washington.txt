@@ -1,4 +1,4 @@
-TEXT GOES HERE
+
 Human-Centered AI
 Guidance for K–12 Public Schools
 Version 3.0 
@@ -6,7 +6,7 @@ Date of publication: July 1, 2024
 Updates: Ethical Considerations for AI:
 A Framework for Responsible Use
 
-TEXT GOES HERE
+
 HUMAN
 EMPOWERMENT
 Watch a video from
@@ -26,7 +26,7 @@ school district administrators, and students to
 engage with AI responsibly, ethically, and safely.
 https://youtu.be/m9Fkw9PWPiM
 
-TEXT GOES HERE
+
 Table of Contents
 Message from Washington State 
 Superintendent Chris Reykdal
